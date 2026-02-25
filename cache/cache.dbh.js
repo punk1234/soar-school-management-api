@@ -7,16 +7,14 @@ const keyCheck = (key) => {
 
 
 
-
 module.exports = ({ prefix, url}) => {
 
     if (!prefix || !url) throw Error('missing in memory arguments');
-    
+
     /** creating inmemory client */
     const redisClient = require('./redis-client').createClient({
         prefix, url
     });
-
 
     return {
         search: {
@@ -210,6 +208,12 @@ module.exports = ({ prefix, url}) => {
                     console.log(`failed to get result for key ${key}`);
                 }
                 /** redis returned string 'null' when the key is not found */
+                return result;
+            },
+
+            incr: async ({ key }) => {
+                keyCheck(key);
+                let result = await redisClient.incr(key);
                 return result;
             },
     

@@ -8,12 +8,18 @@ process.on('uncaughtException', err => {
     console.log(err, err.stack);
 
     process.exit(1)
-})
+});
 
 process.on('unhandledRejection', (reason, promise) => {
     console.log('Unhandled rejection at ', promise, `reason:`, reason);
     process.exit(1)
-})
+});
+
+// Connect to MongoDB
+if (config.dotEnv.MONGO_URI) {
+    const connectMongo = require('./connect/mongo');
+    connectMongo({ uri: config.dotEnv.MONGO_URI });
+}
 
 const cache      = require('./cache/cache.dbh')({
     prefix: config.dotEnv.CACHE_PREFIX ,
@@ -21,7 +27,7 @@ const cache      = require('./cache/cache.dbh')({
 });
 
 const Oyster  = require('oyster-db');
-const oyster     = new Oyster({ 
+const oyster     = new Oyster({
     url: config.dotEnv.OYSTER_REDIS, 
 	prefix: config.dotEnv.OYSTER_PREFIX 
 });
@@ -31,7 +37,7 @@ const cortex     = new Cortex({
     url: config.dotEnv.CORTEX_REDIS,
     type: config.dotEnv.CORTEX_TYPE,
     state: ()=>{
-        return {} 
+        return {};
     },
     activeDelay: "50",
     idlDelay: "200",

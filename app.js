@@ -2,9 +2,10 @@ const config                = require('./config/index.config.js');
 const Cortex                = require('ion-cortex');
 const ManagersLoader        = require('./loaders/ManagersLoader.js');
 
-const mongoDB = config.dotEnv.MONGO_URI? require('./connect/mongo')({
-    uri: config.dotEnv.MONGO_URI
-}):null;
+// Note - variable is not being used can be removed!
+const mongoDB = config.dotEnv.MONGO_URI
+    ? require('./connect/mongo')({ uri: config.dotEnv.MONGO_URI })
+    : null;
 
 const cache = require('./cache/cache.dbh')({
     prefix: config.dotEnv.CACHE_PREFIX ,

@@ -1,6 +1,6 @@
 /** livedb holds a data in the process, 
  * livedb is key-value db
- * manage thier expiration and syncs it with other processes using cortex 
+ * manage their expiration and syncs it with other processes using cortex 
  * users of the live db can subscribe to specific collection and 
  * the listener will be triggered if an item is added to the collection 
  * newly added documents is populated over cortex 

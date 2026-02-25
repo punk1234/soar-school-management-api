@@ -22,8 +22,8 @@ const slugify = (text)=>{
 * @returns boolean
 */
 const isNormalInteg = (str)=>{
-var n = Math.floor(Number(str));
-return n !== Infinity && String(n) === str && n >= 0;
+  var n = Math.floor(Number(str));
+  return n !== Infinity && String(n) === str && n >= 0;
 }
 
 /**
@@ -46,21 +46,21 @@ return obj;
 * @param {*} obj the object that will be injected the path and value
 */
 const setDeepValue = ({path, value, obj, marker}) => {
-if(!marker)marker='.'
-let pfs = path.split(marker);
-let deepRef = obj;
+  if(!marker)marker='.'
+  let pfs = path.split(marker);
+  let deepRef = obj;
 
-for (let i = 0; i < pfs.length; i++) {
+  for (let i = 0; i < pfs.length; i++) {
     if (deepRef[pfs[i]] === undefined || deepRef[pfs[i]] === null) {
-        deepRef[pfs[i]] = {};
+      deepRef[pfs[i]] = {};
     }
     if (i == pfs.length - 1) {
-        deepRef[pfs[i]] = value;
+      deepRef[pfs[i]] = value;
     } else {
-        deepRef = deepRef[pfs[i]];
+      deepRef = deepRef[pfs[i]];
     }
-}
-return obj;
+  }
+  return obj;
 }
 
 const upCaseFirst = (string)=>{
@@ -78,6 +78,13 @@ const inverseObj = (obj)=>{
     }
     return retobj;
 }
+
+//Revisit!!!
+// const logger = {
+//     info: (...args) => console.info(args),
+//     warn: (...args) => console.warn(args),
+//     error: (...args) => console.error(args)
+// }
 
 
 const flattenObject =(ob, marker)=> {
@@ -147,5 +154,4 @@ module.exports = {
   hrTime,
   match,
   isChance,
-
 }
