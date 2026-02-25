@@ -27,7 +27,6 @@ Key capabilities:
 | Framework | qantra-io/axion (Express-based) |
 | Primary Database | MongoDB (via Mongoose) |
 | Cache / Token Store | Redis |
-| Validation | Joi |
 | Authentication | JSON Web Tokens (jsonwebtoken) |
 | Password Hashing | bcrypt |
 | Testing | Jest + Supertest |
