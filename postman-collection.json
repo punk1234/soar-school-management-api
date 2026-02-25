@@ -1,0 +1,4255 @@
+{
+    "info": {
+      "_postman_id": "f608473c-cc02-4ea0-a3c2-756abc3b062b",
+      "name": "Soar School Management API",
+      "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+      "_exporter_id": "33070994"
+    },
+    "item": [
+      {
+        "name": "auth",
+        "item": [
+          {
+            "name": "login",
+            "request": {
+              "method": "POST",
+              "header": [],
+              "body": {
+                "mode": "raw",
+                "raw": "{\n    \"email\": \"akejufatai\",\n    \"password\": \"p@ss  \"\n}",
+                "options": {
+                  "raw": {
+                    "language": "json"
+                  }
+                }
+              },
+              "url": {
+                "raw": "{{BASE_URL}}/api/auth/login",
+                "host": [
+                  "{{BASE_URL}}"
+                ],
+                "path": [
+                  "api",
+                  "auth",
+                  "login"
+                ]
+              }
+            },
+            "response": [
+              {
+                "name": "[200]",
+                "originalRequest": {
+                  "method": "POST",
+                  "header": [],
+                  "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"email\": \"akejufatai@yahoo.com\",\n    \"password\": \"p@ssword\"\n}",
+                    "options": {
+                      "raw": {
+                        "language": "json"
+                      }
+                    }
+                  },
+                  "url": {
+                    "raw": "{{BASE_URL}}/api/auth/login",
+                    "host": [
+                      "{{BASE_URL}}"
+                    ],
+                    "path": [
+                      "api",
+                      "auth",
+                      "login"
+                    ]
+                  }
+                },
+                "status": "OK",
+                "code": 200,
+                "_postman_previewlanguage": null,
+                "header": [
+                  {
+                    "key": "X-Powered-By",
+                    "value": "Express"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json; charset=utf-8"
+                  },
+                  {
+                    "key": "Content-Length",
+                    "value": "472"
+                  },
+                  {
+                    "key": "ETag",
+                    "value": "W/\"1d8-95KV+pFPJZHd5T559VsVdoDW0II\""
+                  },
+                  {
+                    "key": "Date",
+                    "value": "Wed, 25 Feb 2026 15:17:34 GMT"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Keep-Alive",
+                    "value": "timeout=5"
+                  }
+                ],
+                "cookie": [],
+                "body": "{\n    \"ok\": true,\n    \"data\": {\n        \"user\": {\n            \"username\": \"SuperAdmin001\",\n            \"email\": \"akejufatai@yahoo.com\",\n            \"role\": \"superAdmin\",\n            \"isActive\": true,\n            \"createdAt\": \"2026-02-23T13:40:17.996Z\",\n            \"updatedAt\": \"2026-02-23T13:40:17.996Z\",\n            \"id\": \"699c58c1e9172adfb4b3762b\"\n        },\n        \"token\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTljNThjMWU5MTcyYWRmYjRiMzc2MmIiLCJyb2xlIjoic3VwZXJBZG1pbiIsImlhdCI6MTc3MjAzMjY1NCwiZXhwIjoxNzcyMDMyODM0fQ.TlHKXzRogKozvqinxvMW5PR9UbNg9baIlRf_FWhK7eg\"\n    },\n    \"errors\": [],\n    \"message\": \"\"\n}"
+              },
+              {
+                "name": "[401]",
+                "originalRequest": {
+                  "method": "POST",
+                  "header": [],
+                  "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"email\": \"akejufatai@yahoo.com\",\n    \"password\": \"p@ssword  \"\n}",
+                    "options": {
+                      "raw": {
+                        "language": "json"
+                      }
+                    }
+                  },
+                  "url": {
+                    "raw": "{{BASE_URL}}/api/auth/login",
+                    "host": [
+                      "{{BASE_URL}}"
+                    ],
+                    "path": [
+                      "api",
+                      "auth",
+                      "login"
+                    ]
+                  }
+                },
+                "status": "Unauthorized",
+                "code": 401,
+                "_postman_previewlanguage": null,
+                "header": [
+                  {
+                    "key": "X-Powered-By",
+                    "value": "Express"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json; charset=utf-8"
+                  },
+                  {
+                    "key": "Content-Length",
+                    "value": "66"
+                  },
+                  {
+                    "key": "ETag",
+                    "value": "W/\"42-S1n7ObqD6wd1cp4NPbQdwkU2JIE\""
+                  },
+                  {
+                    "key": "Date",
+                    "value": "Wed, 25 Feb 2026 20:47:48 GMT"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Keep-Alive",
+                    "value": "timeout=5"
+                  }
+                ],
+                "cookie": [],
+                "body": "{\n    \"ok\": false,\n    \"data\": {},\n    \"errors\": [],\n    \"message\": \"Invalid Credentials\"\n}"
+              },
+              {
+                "name": "[400]",
+                "originalRequest": {
+                  "method": "POST",
+                  "header": [],
+                  "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"email\": \"akejufatai\",\n    \"password\": \"p@ss  \"\n}",
+                    "options": {
+                      "raw": {
+                        "language": "json"
+                      }
+                    }
+                  },
+                  "url": {
+                    "raw": "{{BASE_URL}}/api/auth/login",
+                    "host": [
+                      "{{BASE_URL}}"
+                    ],
+                    "path": [
+                      "api",
+                      "auth",
+                      "login"
+                    ]
+                  }
+                },
+                "status": "Bad Request",
+                "code": 400,
+                "_postman_previewlanguage": null,
+                "header": [
+                  {
+                    "key": "X-Powered-By",
+                    "value": "Express"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json; charset=utf-8"
+                  },
+                  {
+                    "key": "Content-Length",
+                    "value": "250"
+                  },
+                  {
+                    "key": "ETag",
+                    "value": "W/\"fa-CW8zdK8vRRFf+RcQxgSL+d1b2oI\""
+                  },
+                  {
+                    "key": "Date",
+                    "value": "Wed, 25 Feb 2026 20:48:25 GMT"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Keep-Alive",
+                    "value": "timeout=5"
+                  }
+                ],
+                "cookie": [],
+                "body": "{\n    \"ok\": false,\n    \"data\": {},\n    \"errors\": [\n        {\n            \"label\": \"Email\",\n            \"path\": \"email\",\n            \"message\": \"Email has invalid format\",\n            \"log\": \"_regex\",\n            \"errors\": []\n        },\n        {\n            \"label\": \"Password\",\n            \"path\": \"password\",\n            \"message\": \"Password has invalid length\",\n            \"log\": \"_length\",\n            \"errors\": []\n        }\n    ],\n    \"message\": \"\"\n}"
+              },
+              {
+                "name": "[429]",
+                "originalRequest": {
+                  "method": "POST",
+                  "header": [],
+                  "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"email\": \"akejufatai@yahoo.com\",\n    \"password\": \"p@ssword  \"\n}",
+                    "options": {
+                      "raw": {
+                        "language": "json"
+                      }
+                    }
+                  },
+                  "url": {
+                    "raw": "{{BASE_URL}}/api/auth/login",
+                    "host": [
+                      "{{BASE_URL}}"
+                    ],
+                    "path": [
+                      "api",
+                      "auth",
+                      "login"
+                    ]
+                  }
+                },
+                "status": "Too Many Requests",
+                "code": 429,
+                "_postman_previewlanguage": null,
+                "header": [
+                  {
+                    "key": "X-Powered-By",
+                    "value": "Express"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json; charset=utf-8"
+                  },
+                  {
+                    "key": "Content-Length",
+                    "value": "64"
+                  },
+                  {
+                    "key": "ETag",
+                    "value": "W/\"40-xH4tI8aL751wFRZ92RPACvbvUvw\""
+                  },
+                  {
+                    "key": "Date",
+                    "value": "Wed, 25 Feb 2026 20:50:25 GMT"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Keep-Alive",
+                    "value": "timeout=5"
+                  }
+                ],
+                "cookie": [],
+                "body": "{\n    \"ok\": false,\n    \"data\": {},\n    \"errors\": [],\n    \"message\": \"Too many requests\"\n}"
+              }
+            ]
+          },
+          {
+            "name": "logout",
+            "request": {
+              "auth": {
+                "type": "bearer",
+                "bearer": [
+                  {
+                    "key": "token",
+                    "value": "{{AUTH_TOKEN}}",
+                    "type": "string"
+                  }
+                ]
+              },
+              "method": "POST",
+              "header": [],
+              "url": {
+                "raw": "{{BASE_URL}}/api/auth/logout",
+                "host": [
+                  "{{BASE_URL}}"
+                ],
+                "path": [
+                  "api",
+                  "auth",
+                  "logout"
+                ]
+              }
+            },
+            "response": [
+              {
+                "name": "[200]",
+                "originalRequest": {
+                  "method": "POST",
+                  "header": [],
+                  "url": {
+                    "raw": "{{BASE_URL}}/api/auth/logout",
+                    "host": [
+                      "{{BASE_URL}}"
+                    ],
+                    "path": [
+                      "api",
+                      "auth",
+                      "logout"
+                    ]
+                  }
+                },
+                "status": "OK",
+                "code": 200,
+                "_postman_previewlanguage": null,
+                "header": [
+                  {
+                    "key": "X-Powered-By",
+                    "value": "Express"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json; charset=utf-8"
+                  },
+                  {
+                    "key": "Content-Length",
+                    "value": "46"
+                  },
+                  {
+                    "key": "ETag",
+                    "value": "W/\"2e-aTovcSdKccVyck+FV6HREsBPP6M\""
+                  },
+                  {
+                    "key": "Date",
+                    "value": "Wed, 25 Feb 2026 20:53:10 GMT"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Keep-Alive",
+                    "value": "timeout=5"
+                  }
+                ],
+                "cookie": [],
+                "body": "{\n    \"ok\": true,\n    \"data\": {},\n    \"errors\": [],\n    \"message\": \"\"\n}"
+              },
+              {
+                "name": "[401]",
+                "originalRequest": {
+                  "method": "POST",
+                  "header": [],
+                  "url": {
+                    "raw": "{{BASE_URL}}/api/auth/logout",
+                    "host": [
+                      "{{BASE_URL}}"
+                    ],
+                    "path": [
+                      "api",
+                      "auth",
+                      "logout"
+                    ]
+                  }
+                },
+                "status": "Unauthorized",
+                "code": 401,
+                "_postman_previewlanguage": null,
+                "header": [
+                  {
+                    "key": "X-Powered-By",
+                    "value": "Express"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json; charset=utf-8"
+                  },
+                  {
+                    "key": "Content-Length",
+                    "value": "59"
+                  },
+                  {
+                    "key": "ETag",
+                    "value": "W/\"3b-QGrm7INQ/df7Cyw7zzzwTNm6Fvk\""
+                  },
+                  {
+                    "key": "Date",
+                    "value": "Wed, 25 Feb 2026 20:51:02 GMT"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Keep-Alive",
+                    "value": "timeout=5"
+                  }
+                ],
+                "cookie": [],
+                "body": "{\n    \"ok\": false,\n    \"data\": {},\n    \"errors\": [],\n    \"message\": \"Unauthorized\"\n}"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "user",
+        "item": [
+          {
+            "name": "create user",
+            "request": {
+              "auth": {
+                "type": "bearer",
+                "bearer": [
+                  {
+                    "key": "token",
+                    "value": "{{AUTH_TOKEN}}",
+                    "type": "string"
+                  }
+                ]
+              },
+              "method": "POST",
+              "header": [],
+              "body": {
+                "mode": "raw",
+                "raw": "{\n    \"name\": \"aBc    \",\n    \"email\": \"abc003@example.com\",\n    \"password\": \"abc\",\n    \"schoolId\": \"699c811f3f5e16e93eb4379f\"\n}",
+                "options": {
+                  "raw": {
+                    "language": "json"
+                  }
+                }
+              },
+              "url": {
+                "raw": "http://localhost:5111/api/user/createUser",
+                "protocol": "http",
+                "host": [
+                  "localhost"
+                ],
+                "port": "5111",
+                "path": [
+                  "api",
+                  "user",
+                  "createUser"
+                ]
+              }
+            },
+            "response": [
+              {
+                "name": "[200]",
+                "originalRequest": {
+                  "method": "POST",
+                  "header": [],
+                  "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"name\": \"aBc    \",\n    \"email\": \"abc004@example.com\",\n    \"password\": \"abcd1234\",\n    \"schoolId\": \"699c811f3f5e16e93eb4379f\"\n}",
+                    "options": {
+                      "raw": {
+                        "language": "json"
+                      }
+                    }
+                  },
+                  "url": {
+                    "raw": "{{BASE_URL}}/api/user/createUser",
+                    "host": [
+                      "{{BASE_URL}}"
+                    ],
+                    "path": [
+                      "api",
+                      "user",
+                      "createUser"
+                    ]
+                  }
+                },
+                "status": "OK",
+                "code": 200,
+                "_postman_previewlanguage": null,
+                "header": [
+                  {
+                    "key": "X-Powered-By",
+                    "value": "Express"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json; charset=utf-8"
+                  },
+                  {
+                    "key": "Content-Length",
+                    "value": "272"
+                  },
+                  {
+                    "key": "ETag",
+                    "value": "W/\"110-NoC2RYVFPE87qeDVgIMfTDHSGv8\""
+                  },
+                  {
+                    "key": "Date",
+                    "value": "Wed, 25 Feb 2026 20:56:05 GMT"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Keep-Alive",
+                    "value": "timeout=5"
+                  }
+                ],
+                "cookie": [],
+                "body": "{\n    \"ok\": true,\n    \"data\": {\n        \"email\": \"abc004@example.com\",\n        \"name\": \"aBc\",\n        \"role\": \"schoolAdmin\",\n        \"schoolId\": \"699c811f3f5e16e93eb4379f\",\n        \"isActive\": true,\n        \"createdAt\": \"2026-02-25T20:56:05.741Z\",\n        \"updatedAt\": \"2026-02-25T20:56:05.741Z\",\n        \"id\": \"699f61e5e675765b431d6571\"\n    },\n    \"errors\": [],\n    \"message\": \"\"\n}"
+              },
+              {
+                "name": "[400]",
+                "originalRequest": {
+                  "method": "POST",
+                  "header": [],
+                  "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"name\": \"aBc    \",\n    \"email\": \"abc004example.com\",\n    \"password\": \"abcd\",\n    \"schoolId\": \"699c811f3f5e16e93eb4379f\"\n}",
+                    "options": {
+                      "raw": {
+                        "language": "json"
+                      }
+                    }
+                  },
+                  "url": {
+                    "raw": "{{BASE_URL}}/api/user/createUser",
+                    "host": [
+                      "{{BASE_URL}}"
+                    ],
+                    "path": [
+                      "api",
+                      "user",
+                      "createUser"
+                    ]
+                  }
+                },
+                "status": "Bad Request",
+                "code": 400,
+                "_postman_previewlanguage": null,
+                "header": [
+                  {
+                    "key": "X-Powered-By",
+                    "value": "Express"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json; charset=utf-8"
+                  },
+                  {
+                    "key": "Content-Length",
+                    "value": "250"
+                  },
+                  {
+                    "key": "ETag",
+                    "value": "W/\"fa-CW8zdK8vRRFf+RcQxgSL+d1b2oI\""
+                  },
+                  {
+                    "key": "Date",
+                    "value": "Wed, 25 Feb 2026 20:56:33 GMT"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Keep-Alive",
+                    "value": "timeout=5"
+                  }
+                ],
+                "cookie": [],
+                "body": "{\n    \"ok\": false,\n    \"data\": {},\n    \"errors\": [\n        {\n            \"label\": \"Email\",\n            \"path\": \"email\",\n            \"message\": \"Email has invalid format\",\n            \"log\": \"_regex\",\n            \"errors\": []\n        },\n        {\n            \"label\": \"Password\",\n            \"path\": \"password\",\n            \"message\": \"Password has invalid length\",\n            \"log\": \"_length\",\n            \"errors\": []\n        }\n    ],\n    \"message\": \"\"\n}"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "school",
+        "item": [
+          {
+            "name": "add school",
+            "request": {
+              "auth": {
+                "type": "bearer",
+                "bearer": [
+                  {
+                    "key": "token",
+                    "value": "{{AUTH_TOKEN}}",
+                    "type": "string"
+                  }
+                ]
+              },
+              "method": "POST",
+              "header": [],
+              "body": {
+                "mode": "raw",
+                "raw": "{\n    \"name\": \"Boys School 13\",\n    \"address\": \" 13, main street, ketu, lagos.  \",\n    \"email\": \"abc@example.com\",\n    \"capacity\": 5\n}",
+                "options": {
+                  "raw": {
+                    "language": "json"
+                  }
+                }
+              },
+              "url": {
+                "raw": "{{BASE_URL}}/api/school/createSchool",
+                "host": [
+                  "{{BASE_URL}}"
+                ],
+                "path": [
+                  "api",
+                  "school",
+                  "createSchool"
+                ]
+              }
+            },
+            "response": [
+              {
+                "name": "[409]",
+                "originalRequest": {
+                  "method": "POST",
+                  "header": [],
+                  "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"name\": \"Boys School 10\",\n    \"address\": \" 13, main street, ketu, lagos.  \",\n    \"email\": \"abc@example.com\",\n    \"capacity\": 5\n}",
+                    "options": {
+                      "raw": {
+                        "language": "json"
+                      }
+                    }
+                  },
+                  "url": {
+                    "raw": "{{BASE_URL}}/api/school/createSchool",
+                    "host": [
+                      "{{BASE_URL}}"
+                    ],
+                    "path": [
+                      "api",
+                      "school",
+                      "createSchool"
+                    ]
+                  }
+                },
+                "status": "Conflict",
+                "code": 409,
+                "_postman_previewlanguage": null,
+                "header": [
+                  {
+                    "key": "X-Powered-By",
+                    "value": "Express"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json; charset=utf-8"
+                  },
+                  {
+                    "key": "Content-Length",
+                    "value": "79"
+                  },
+                  {
+                    "key": "ETag",
+                    "value": "W/\"4f-1OJAO3HKsyvf3H15viUhR/vrZSw\""
+                  },
+                  {
+                    "key": "Date",
+                    "value": "Wed, 25 Feb 2026 20:56:53 GMT"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Keep-Alive",
+                    "value": "timeout=5"
+                  }
+                ],
+                "cookie": [],
+                "body": "{\n    \"ok\": false,\n    \"data\": {},\n    \"errors\": [],\n    \"message\": \"School with name already exists!\"\n}"
+              },
+              {
+                "name": "[200]",
+                "originalRequest": {
+                  "method": "POST",
+                  "header": [],
+                  "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"name\": \"Boys School 12\",\n    \"address\": \" 13, main street, ketu, lagos.  \",\n    \"email\": \"abc@example.com\",\n    \"capacity\": 5\n}",
+                    "options": {
+                      "raw": {
+                        "language": "json"
+                      }
+                    }
+                  },
+                  "url": {
+                    "raw": "{{BASE_URL}}/api/school/createSchool",
+                    "host": [
+                      "{{BASE_URL}}"
+                    ],
+                    "path": [
+                      "api",
+                      "school",
+                      "createSchool"
+                    ]
+                  }
+                },
+                "status": "OK",
+                "code": 200,
+                "_postman_previewlanguage": null,
+                "header": [
+                  {
+                    "key": "X-Powered-By",
+                    "value": "Express"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json; charset=utf-8"
+                  },
+                  {
+                    "key": "Content-Length",
+                    "value": "286"
+                  },
+                  {
+                    "key": "ETag",
+                    "value": "W/\"11e-PCnLaccNR99ska1WGMFGv/ZpbaQ\""
+                  },
+                  {
+                    "key": "Date",
+                    "value": "Wed, 25 Feb 2026 20:57:14 GMT"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Keep-Alive",
+                    "value": "timeout=5"
+                  }
+                ],
+                "cookie": [],
+                "body": "{\n    \"ok\": true,\n    \"data\": {\n        \"name\": \"Boys School 12\",\n        \"address\": \"13, main street, ketu, lagos.\",\n        \"email\": \"abc@example.com\",\n        \"createdBy\": \"699c58c1e9172adfb4b3762b\",\n        \"createdAt\": \"2026-02-25T20:57:13.078Z\",\n        \"updatedAt\": \"2026-02-25T20:57:13.078Z\",\n        \"id\": \"699f6229e675765b431d6575\"\n    },\n    \"errors\": [],\n    \"message\": \"\"\n}"
+              }
+            ]
+          },
+          {
+            "name": "get school",
+            "protocolProfileBehavior": {
+              "disableBodyPruning": true
+            },
+            "request": {
+              "auth": {
+                "type": "bearer",
+                "bearer": [
+                  {
+                    "key": "token",
+                    "value": "{{AUTH_TOKEN}}",
+                    "type": "string"
+                  }
+                ]
+              },
+              "method": "GET",
+              "header": [],
+              "body": {
+                "mode": "raw",
+                "raw": "",
+                "options": {
+                  "raw": {
+                    "language": "json"
+                  }
+                }
+              },
+              "url": {
+                "raw": "{{BASE_URL}}/api/school/getSchool?id=699f6229e675765b431d6575",
+                "host": [
+                  "{{BASE_URL}}"
+                ],
+                "path": [
+                  "api",
+                  "school",
+                  "getSchool"
+                ],
+                "query": [
+                  {
+                    "key": "id",
+                    "value": "699f6229e675765b431d6575"
+                  }
+                ]
+              }
+            },
+            "response": [
+              {
+                "name": "[401]",
+                "originalRequest": {
+                  "method": "GET",
+                  "header": [],
+                  "body": {
+                    "mode": "raw",
+                    "raw": "",
+                    "options": {
+                      "raw": {
+                        "language": "json"
+                      }
+                    }
+                  },
+                  "url": {
+                    "raw": "{{BASE_URL}}/api/school/getSchool?id=699c8706bf2209e112db31b2",
+                    "host": [
+                      "{{BASE_URL}}"
+                    ],
+                    "path": [
+                      "api",
+                      "school",
+                      "getSchool"
+                    ],
+                    "query": [
+                      {
+                        "key": "id",
+                        "value": "699c8706bf2209e112db31b2"
+                      }
+                    ]
+                  }
+                },
+                "status": "Unauthorized",
+                "code": 401,
+                "_postman_previewlanguage": null,
+                "header": [
+                  {
+                    "key": "X-Powered-By",
+                    "value": "Express"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json; charset=utf-8"
+                  },
+                  {
+                    "key": "Content-Length",
+                    "value": "59"
+                  },
+                  {
+                    "key": "ETag",
+                    "value": "W/\"3b-QGrm7INQ/df7Cyw7zzzwTNm6Fvk\""
+                  },
+                  {
+                    "key": "Date",
+                    "value": "Wed, 25 Feb 2026 20:58:52 GMT"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Keep-Alive",
+                    "value": "timeout=5"
+                  }
+                ],
+                "cookie": [],
+                "body": "{\n    \"ok\": false,\n    \"data\": {},\n    \"errors\": [],\n    \"message\": \"Unauthorized\"\n}"
+              },
+              {
+                "name": "[200]",
+                "originalRequest": {
+                  "method": "GET",
+                  "header": [],
+                  "body": {
+                    "mode": "raw",
+                    "raw": "",
+                    "options": {
+                      "raw": {
+                        "language": "json"
+                      }
+                    }
+                  },
+                  "url": {
+                    "raw": "{{BASE_URL}}/api/school/getSchool?id=699f6229e675765b431d6575",
+                    "host": [
+                      "{{BASE_URL}}"
+                    ],
+                    "path": [
+                      "api",
+                      "school",
+                      "getSchool"
+                    ],
+                    "query": [
+                      {
+                        "key": "id",
+                        "value": "699f6229e675765b431d6575"
+                      }
+                    ]
+                  }
+                },
+                "status": "OK",
+                "code": 200,
+                "_postman_previewlanguage": null,
+                "header": [
+                  {
+                    "key": "X-Powered-By",
+                    "value": "Express"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json; charset=utf-8"
+                  },
+                  {
+                    "key": "Content-Length",
+                    "value": "286"
+                  },
+                  {
+                    "key": "ETag",
+                    "value": "W/\"11e-PCnLaccNR99ska1WGMFGv/ZpbaQ\""
+                  },
+                  {
+                    "key": "Date",
+                    "value": "Wed, 25 Feb 2026 20:59:36 GMT"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Keep-Alive",
+                    "value": "timeout=5"
+                  }
+                ],
+                "cookie": [],
+                "body": "{\n    \"ok\": true,\n    \"data\": {\n        \"name\": \"Boys School 12\",\n        \"address\": \"13, main street, ketu, lagos.\",\n        \"email\": \"abc@example.com\",\n        \"createdBy\": \"699c58c1e9172adfb4b3762b\",\n        \"createdAt\": \"2026-02-25T20:57:13.078Z\",\n        \"updatedAt\": \"2026-02-25T20:57:13.078Z\",\n        \"id\": \"699f6229e675765b431d6575\"\n    },\n    \"errors\": [],\n    \"message\": \"\"\n}"
+              }
+            ]
+          },
+          {
+            "name": "list schools",
+            "protocolProfileBehavior": {
+              "disableBodyPruning": true
+            },
+            "request": {
+              "auth": {
+                "type": "bearer",
+                "bearer": [
+                  {
+                    "key": "token",
+                    "value": "{{AUTH_TOKEN}}",
+                    "type": "string"
+                  }
+                ]
+              },
+              "method": "GET",
+              "header": [],
+              "body": {
+                "mode": "raw",
+                "raw": ""
+              },
+              "url": {
+                "raw": "{{BASE_URL}}/api/school/listSchools?page=2&limit=5",
+                "host": [
+                  "{{BASE_URL}}"
+                ],
+                "path": [
+                  "api",
+                  "school",
+                  "listSchools"
+                ],
+                "query": [
+                  {
+                    "key": "page",
+                    "value": "2"
+                  },
+                  {
+                    "key": "limit",
+                    "value": "5"
+                  }
+                ]
+              }
+            },
+            "response": [
+              {
+                "name": "[200]",
+                "originalRequest": {
+                  "method": "GET",
+                  "header": [],
+                  "body": {
+                    "mode": "raw",
+                    "raw": ""
+                  },
+                  "url": {
+                    "raw": "{{BASE_URL}}/api/school/listSchools?page=2&limit=5",
+                    "host": [
+                      "{{BASE_URL}}"
+                    ],
+                    "path": [
+                      "api",
+                      "school",
+                      "listSchools"
+                    ],
+                    "query": [
+                      {
+                        "key": "page",
+                        "value": "2"
+                      },
+                      {
+                        "key": "limit",
+                        "value": "5"
+                      }
+                    ]
+                  }
+                },
+                "status": "OK",
+                "code": 200,
+                "_postman_previewlanguage": null,
+                "header": [
+                  {
+                    "key": "X-Powered-By",
+                    "value": "Express"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json; charset=utf-8"
+                  },
+                  {
+                    "key": "Content-Length",
+                    "value": "1254"
+                  },
+                  {
+                    "key": "ETag",
+                    "value": "W/\"4e6-hNRGk84RbhsgbXdd1JwWJ61X270\""
+                  },
+                  {
+                    "key": "Date",
+                    "value": "Wed, 25 Feb 2026 21:01:19 GMT"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Keep-Alive",
+                    "value": "timeout=5"
+                  }
+                ],
+                "cookie": [],
+                "body": "{\n    \"ok\": true,\n    \"data\": {\n        \"records\": [\n            {\n                \"name\": \"Boys School 6\",\n                \"address\": \"13, Gregory street, ketu, lagos.\",\n                \"email\": \"abc@example.com\",\n                \"createdBy\": \"699c58c1e9172adfb4b3762b\",\n                \"createdAt\": \"2026-02-23T16:57:36.270Z\",\n                \"updatedAt\": \"2026-02-23T16:57:36.270Z\",\n                \"id\": \"699c8700bf2209e112db31b0\"\n            },\n            {\n                \"name\": \"Boys School 5\",\n                \"address\": \" 13, Gregory street, ketu, lagos.  \",\n                \"email\": \"abc@example.com\",\n                \"createdBy\": \"699c58c1e9172adfb4b3762b\",\n                \"createdAt\": \"2026-02-23T16:52:57.875Z\",\n                \"updatedAt\": \"2026-02-23T16:52:57.875Z\",\n                \"id\": \"699c85e953265c2129006150\"\n            },\n            {\n                \"name\": \"Boys School 4\",\n                \"address\": \"13, Gregory street, ketu, lagos\",\n                \"email\": \"abc@example.com\",\n                \"createdBy\": \"699c58c1e9172adfb4b3762b\",\n                \"createdAt\": \"2026-02-23T16:52:00.073Z\",\n                \"updatedAt\": \"2026-02-23T16:52:00.073Z\",\n                \"id\": \"699c85b053265c212900614c\"\n            },\n            {\n                \"name\": \"Boys School 3\",\n                \"createdBy\": \"699c58c1e9172adfb4b3762b\",\n                \"createdAt\": \"2026-02-23T16:46:08.419Z\",\n                \"updatedAt\": \"2026-02-23T17:54:28.638Z\",\n                \"id\": \"699c8450446198b2e40ffedc\"\n            },\n            {\n                \"name\": \"Boys School 1\",\n                \"createdBy\": \"699c58c1e9172adfb4b3762b\",\n                \"createdAt\": \"2026-02-23T16:33:39.612Z\",\n                \"updatedAt\": \"2026-02-23T16:33:39.612Z\",\n                \"id\": \"699c81630a4d2ee8500efb57\"\n            }\n        ],\n        \"total\": 11,\n        \"__auth\": {\n            \"userId\": \"699c58c1e9172adfb4b3762b\",\n            \"role\": \"superAdmin\",\n            \"iat\": 1772053162,\n            \"exp\": 1772053342\n        }\n    },\n    \"errors\": [],\n    \"message\": \"\"\n}"
+              }
+            ]
+          },
+          {
+            "name": "update school",
+            "request": {
+              "auth": {
+                "type": "bearer",
+                "bearer": [
+                  {
+                    "key": "token",
+                    "value": "{{AUTH_TOKEN}}",
+                    "type": "string"
+                  }
+                ]
+              },
+              "method": "PATCH",
+              "header": [],
+              "body": {
+                "mode": "raw",
+                "raw": "{\n    \"name\": \"Boys School 70\",\n    \"address\": \" 13, Gregory street, ketu, lagos.  \",\n    \"email\": \"abc@example.com\",\n    \"capacity\": 3\n}",
+                "options": {
+                  "raw": {
+                    "language": "json"
+                  }
+                }
+              },
+              "url": {
+                "raw": "{{BASE_URL}}/api/school/updateSchool?id=699c8700bf2209e112db31b0",
+                "host": [
+                  "{{BASE_URL}}"
+                ],
+                "path": [
+                  "api",
+                  "school",
+                  "updateSchool"
+                ],
+                "query": [
+                  {
+                    "key": "id",
+                    "value": "699c8700bf2209e112db31b0"
+                  }
+                ]
+              }
+            },
+            "response": [
+              {
+                "name": "[200]",
+                "originalRequest": {
+                  "method": "PATCH",
+                  "header": [],
+                  "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"name\": \"Boys School 70\",\n    \"address\": \" 13, Gregory street, ketu, lagos.  \",\n    \"email\": \"abc@example.com\",\n    \"capacity\": 3\n}",
+                    "options": {
+                      "raw": {
+                        "language": "json"
+                      }
+                    }
+                  },
+                  "url": {
+                    "raw": "{{BASE_URL}}/api/school/updateSchool?id=699c8700bf2209e112db31b0",
+                    "host": [
+                      "{{BASE_URL}}"
+                    ],
+                    "path": [
+                      "api",
+                      "school",
+                      "updateSchool"
+                    ],
+                    "query": [
+                      {
+                        "key": "id",
+                        "value": "699c8700bf2209e112db31b0"
+                      }
+                    ]
+                  }
+                },
+                "status": "OK",
+                "code": 200,
+                "_postman_previewlanguage": null,
+                "header": [
+                  {
+                    "key": "X-Powered-By",
+                    "value": "Express"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json; charset=utf-8"
+                  },
+                  {
+                    "key": "Content-Length",
+                    "value": "289"
+                  },
+                  {
+                    "key": "ETag",
+                    "value": "W/\"121-K/qqFWgaY++EoUuutgsFcFXTh74\""
+                  },
+                  {
+                    "key": "Date",
+                    "value": "Wed, 25 Feb 2026 21:04:22 GMT"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Keep-Alive",
+                    "value": "timeout=5"
+                  }
+                ],
+                "cookie": [],
+                "body": "{\n    \"ok\": true,\n    \"data\": {\n        \"name\": \"Boys School 70\",\n        \"address\": \"13, Gregory street, ketu, lagos.\",\n        \"email\": \"abc@example.com\",\n        \"createdBy\": \"699c58c1e9172adfb4b3762b\",\n        \"createdAt\": \"2026-02-23T16:57:36.270Z\",\n        \"updatedAt\": \"2026-02-25T21:04:22.971Z\",\n        \"id\": \"699c8700bf2209e112db31b0\"\n    },\n    \"errors\": [],\n    \"message\": \"\"\n}"
+              },
+              {
+                "name": "[400]",
+                "originalRequest": {
+                  "method": "PATCH",
+                  "header": [],
+                  "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"name\": \"Boys School 70\",\n    \"address\": \" 13, Gregory street, ketu, lagos.  \",\n    \"email\": \"abc@example.com\",\n    \"capacity\": 3\n}",
+                    "options": {
+                      "raw": {
+                        "language": "json"
+                      }
+                    }
+                  },
+                  "url": {
+                    "raw": "{{BASE_URL}}/api/school/updateSchool?id=699c8450446198b2e40ffedd",
+                    "host": [
+                      "{{BASE_URL}}"
+                    ],
+                    "path": [
+                      "api",
+                      "school",
+                      "updateSchool"
+                    ],
+                    "query": [
+                      {
+                        "key": "id",
+                        "value": "699c8450446198b2e40ffedd"
+                      }
+                    ]
+                  }
+                },
+                "status": "Not Found",
+                "code": 404,
+                "_postman_previewlanguage": null,
+                "header": [
+                  {
+                    "key": "X-Powered-By",
+                    "value": "Express"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json; charset=utf-8"
+                  },
+                  {
+                    "key": "Content-Length",
+                    "value": "63"
+                  },
+                  {
+                    "key": "ETag",
+                    "value": "W/\"3f-hCxoe0vOglgHl9nWxFxkxE5WIXc\""
+                  },
+                  {
+                    "key": "Date",
+                    "value": "Wed, 25 Feb 2026 21:04:02 GMT"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Keep-Alive",
+                    "value": "timeout=5"
+                  }
+                ],
+                "cookie": [],
+                "body": "{\n    \"ok\": false,\n    \"data\": {},\n    \"errors\": [],\n    \"message\": \"School not found\"\n}"
+              },
+              {
+                "name": "[409]",
+                "originalRequest": {
+                  "method": "PATCH",
+                  "header": [],
+                  "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"name\": \"Boys School 7\",\n    \"address\": \" 13, Gregory street, ketu, lagos.  \",\n    \"email\": \"abc@example.com\",\n    \"capacity\": -1.2\n}",
+                    "options": {
+                      "raw": {
+                        "language": "json"
+                      }
+                    }
+                  },
+                  "url": {
+                    "raw": "{{BASE_URL}}/api/school/updateSchool?id=699c8450446198b2e40ffedc",
+                    "host": [
+                      "{{BASE_URL}}"
+                    ],
+                    "path": [
+                      "api",
+                      "school",
+                      "updateSchool"
+                    ],
+                    "query": [
+                      {
+                        "key": "id",
+                        "value": "699c8450446198b2e40ffedc"
+                      }
+                    ]
+                  }
+                },
+                "status": "Conflict",
+                "code": 409,
+                "_postman_previewlanguage": null,
+                "header": [
+                  {
+                    "key": "X-Powered-By",
+                    "value": "Express"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json; charset=utf-8"
+                  },
+                  {
+                    "key": "Content-Length",
+                    "value": "79"
+                  },
+                  {
+                    "key": "ETag",
+                    "value": "W/\"4f-1OJAO3HKsyvf3H15viUhR/vrZSw\""
+                  },
+                  {
+                    "key": "Date",
+                    "value": "Wed, 25 Feb 2026 21:02:05 GMT"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Keep-Alive",
+                    "value": "timeout=5"
+                  }
+                ],
+                "cookie": [],
+                "body": "{\n    \"ok\": false,\n    \"data\": {},\n    \"errors\": [],\n    \"message\": \"School with name already exists!\"\n}"
+              },
+              {
+                "name": "[401]",
+                "originalRequest": {
+                  "method": "PATCH",
+                  "header": [],
+                  "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"name\": \"Boys School 70\",\n    \"address\": \" 13, Gregory street, ketu, lagos.  \",\n    \"email\": \"abc@example.com\",\n    \"capacity\": -1.2\n}",
+                    "options": {
+                      "raw": {
+                        "language": "json"
+                      }
+                    }
+                  },
+                  "url": {
+                    "raw": "{{BASE_URL}}/api/school/updateSchool?id=699c8450446198b2e40ffedc",
+                    "host": [
+                      "{{BASE_URL}}"
+                    ],
+                    "path": [
+                      "api",
+                      "school",
+                      "updateSchool"
+                    ],
+                    "query": [
+                      {
+                        "key": "id",
+                        "value": "699c8450446198b2e40ffedc"
+                      }
+                    ]
+                  }
+                },
+                "status": "Unauthorized",
+                "code": 401,
+                "_postman_previewlanguage": null,
+                "header": [
+                  {
+                    "key": "X-Powered-By",
+                    "value": "Express"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json; charset=utf-8"
+                  },
+                  {
+                    "key": "Content-Length",
+                    "value": "59"
+                  },
+                  {
+                    "key": "ETag",
+                    "value": "W/\"3b-QGrm7INQ/df7Cyw7zzzwTNm6Fvk\""
+                  },
+                  {
+                    "key": "Date",
+                    "value": "Wed, 25 Feb 2026 21:02:48 GMT"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Keep-Alive",
+                    "value": "timeout=5"
+                  }
+                ],
+                "cookie": [],
+                "body": "{\n    \"ok\": false,\n    \"data\": {},\n    \"errors\": [],\n    \"message\": \"Unauthorized\"\n}"
+              }
+            ]
+          },
+          {
+            "name": "delete school",
+            "request": {
+              "auth": {
+                "type": "bearer",
+                "bearer": [
+                  {
+                    "key": "token",
+                    "value": "{{AUTH_TOKEN}}",
+                    "type": "string"
+                  }
+                ]
+              },
+              "method": "DELETE",
+              "header": [],
+              "url": {
+                "raw": "{{BASE_URL}}/api/school/deleteSchool?id=699f644ebd8ab41b3d44f70b",
+                "host": [
+                  "{{BASE_URL}}"
+                ],
+                "path": [
+                  "api",
+                  "school",
+                  "deleteSchool"
+                ],
+                "query": [
+                  {
+                    "key": "id",
+                    "value": "699f644ebd8ab41b3d44f70b"
+                  }
+                ]
+              }
+            },
+            "response": [
+              {
+                "name": "[200]",
+                "originalRequest": {
+                  "method": "DELETE",
+                  "header": [],
+                  "url": {
+                    "raw": "{{BASE_URL}}/api/school/deleteSchool?id=699f644ebd8ab41b3d44f70b",
+                    "host": [
+                      "{{BASE_URL}}"
+                    ],
+                    "path": [
+                      "api",
+                      "school",
+                      "deleteSchool"
+                    ],
+                    "query": [
+                      {
+                        "key": "id",
+                        "value": "699f644ebd8ab41b3d44f70b"
+                      }
+                    ]
+                  }
+                },
+                "status": "OK",
+                "code": 200,
+                "_postman_previewlanguage": null,
+                "header": [
+                  {
+                    "key": "X-Powered-By",
+                    "value": "Express"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json; charset=utf-8"
+                  },
+                  {
+                    "key": "Content-Length",
+                    "value": "46"
+                  },
+                  {
+                    "key": "ETag",
+                    "value": "W/\"2e-aTovcSdKccVyck+FV6HREsBPP6M\""
+                  },
+                  {
+                    "key": "Date",
+                    "value": "Wed, 25 Feb 2026 21:06:38 GMT"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Keep-Alive",
+                    "value": "timeout=5"
+                  }
+                ],
+                "cookie": [],
+                "body": "{\n    \"ok\": true,\n    \"data\": {},\n    \"errors\": [],\n    \"message\": \"\"\n}"
+              },
+              {
+                "name": "[404]",
+                "originalRequest": {
+                  "method": "DELETE",
+                  "header": [],
+                  "url": {
+                    "raw": "{{BASE_URL}}/api/school/deleteSchool?id=699c8700bf2209e112db31b1",
+                    "host": [
+                      "{{BASE_URL}}"
+                    ],
+                    "path": [
+                      "api",
+                      "school",
+                      "deleteSchool"
+                    ],
+                    "query": [
+                      {
+                        "key": "id",
+                        "value": "699c8700bf2209e112db31b1"
+                      }
+                    ]
+                  }
+                },
+                "status": "Not Found",
+                "code": 404,
+                "_postman_previewlanguage": null,
+                "header": [
+                  {
+                    "key": "X-Powered-By",
+                    "value": "Express"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json; charset=utf-8"
+                  },
+                  {
+                    "key": "Content-Length",
+                    "value": "63"
+                  },
+                  {
+                    "key": "ETag",
+                    "value": "W/\"3f-hCxoe0vOglgHl9nWxFxkxE5WIXc\""
+                  },
+                  {
+                    "key": "Date",
+                    "value": "Wed, 25 Feb 2026 21:05:04 GMT"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Keep-Alive",
+                    "value": "timeout=5"
+                  }
+                ],
+                "cookie": [],
+                "body": "{\n    \"ok\": false,\n    \"data\": {},\n    \"errors\": [],\n    \"message\": \"School not found\"\n}"
+              },
+              {
+                "name": "[401]",
+                "originalRequest": {
+                  "method": "DELETE",
+                  "header": [],
+                  "url": {
+                    "raw": "{{BASE_URL}}/api/school/deleteSchool?id=699f644ebd8ab41b3d44f70b",
+                    "host": [
+                      "{{BASE_URL}}"
+                    ],
+                    "path": [
+                      "api",
+                      "school",
+                      "deleteSchool"
+                    ],
+                    "query": [
+                      {
+                        "key": "id",
+                        "value": "699f644ebd8ab41b3d44f70b"
+                      }
+                    ]
+                  }
+                },
+                "status": "Unauthorized",
+                "code": 401,
+                "_postman_previewlanguage": null,
+                "header": [
+                  {
+                    "key": "X-Powered-By",
+                    "value": "Express"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json; charset=utf-8"
+                  },
+                  {
+                    "key": "Content-Length",
+                    "value": "59"
+                  },
+                  {
+                    "key": "ETag",
+                    "value": "W/\"3b-QGrm7INQ/df7Cyw7zzzwTNm6Fvk\""
+                  },
+                  {
+                    "key": "Date",
+                    "value": "Wed, 25 Feb 2026 21:07:02 GMT"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Keep-Alive",
+                    "value": "timeout=5"
+                  }
+                ],
+                "cookie": [],
+                "body": "{\n    \"ok\": false,\n    \"data\": {},\n    \"errors\": [],\n    \"message\": \"Unauthorized\"\n}"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "classroom",
+        "item": [
+          {
+            "name": "add classroom",
+            "request": {
+              "auth": {
+                "type": "bearer",
+                "bearer": [
+                  {
+                    "key": "token",
+                    "value": "{{AUTH_TOKEN}}",
+                    "type": "string"
+                  }
+                ]
+              },
+              "method": "POST",
+              "header": [],
+              "body": {
+                "mode": "raw",
+                "raw": "{\n    \"name\": \"Class C\",\n    \"capacity\": 1,\n    \"resources\": [\n        \"r1\",\n        \"r2\",\n        \"r3\"\n    ],\n    \"schoolId\": \"699d6961c2be0ad8bdce930e\"\n}",
+                "options": {
+                  "raw": {
+                    "language": "json"
+                  }
+                }
+              },
+              "url": {
+                "raw": "{{BASE_URL}}/api/classroom/createClassroom",
+                "host": [
+                  "{{BASE_URL}}"
+                ],
+                "path": [
+                  "api",
+                  "classroom",
+                  "createClassroom"
+                ]
+              }
+            },
+            "response": [
+              {
+                "name": "[401]",
+                "originalRequest": {
+                  "method": "POST",
+                  "header": [],
+                  "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"name\": \"Class C\",\n    \"capacity\": 1,\n    \"resources\": [\n        \"r1\",\n        \"r2\",\n        \"r3\"\n    ],\n    \"schoolId\": \"699d6961c2be0ad8bdce930e\"\n}",
+                    "options": {
+                      "raw": {
+                        "language": "json"
+                      }
+                    }
+                  },
+                  "url": {
+                    "raw": "{{BASE_URL}}/api/classroom/createClassroom",
+                    "host": [
+                      "{{BASE_URL}}"
+                    ],
+                    "path": [
+                      "api",
+                      "classroom",
+                      "createClassroom"
+                    ]
+                  }
+                },
+                "status": "Unauthorized",
+                "code": 401,
+                "_postman_previewlanguage": null,
+                "header": [
+                  {
+                    "key": "X-Powered-By",
+                    "value": "Express"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json; charset=utf-8"
+                  },
+                  {
+                    "key": "Content-Length",
+                    "value": "59"
+                  },
+                  {
+                    "key": "ETag",
+                    "value": "W/\"3b-QGrm7INQ/df7Cyw7zzzwTNm6Fvk\""
+                  },
+                  {
+                    "key": "Date",
+                    "value": "Wed, 25 Feb 2026 21:07:32 GMT"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Keep-Alive",
+                    "value": "timeout=5"
+                  }
+                ],
+                "cookie": [],
+                "body": "{\n    \"ok\": false,\n    \"data\": {},\n    \"errors\": [],\n    \"message\": \"Unauthorized\"\n}"
+              },
+              {
+                "name": "[200]",
+                "originalRequest": {
+                  "method": "POST",
+                  "header": [],
+                  "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"name\": \"Class C\",\n    \"capacity\": 1,\n    \"resources\": [\n        \"r1\",\n        \"r2\",\n        \"r3\"\n    ],\n    \"schoolId\": \"699d6961c2be0ad8bdce930e\"\n}",
+                    "options": {
+                      "raw": {
+                        "language": "json"
+                      }
+                    }
+                  },
+                  "url": {
+                    "raw": "{{BASE_URL}}/api/classroom/createClassroom",
+                    "host": [
+                      "{{BASE_URL}}"
+                    ],
+                    "path": [
+                      "api",
+                      "classroom",
+                      "createClassroom"
+                    ]
+                  }
+                },
+                "status": "OK",
+                "code": 200,
+                "_postman_previewlanguage": null,
+                "header": [
+                  {
+                    "key": "X-Powered-By",
+                    "value": "Express"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json; charset=utf-8"
+                  },
+                  {
+                    "key": "Content-Length",
+                    "value": "291"
+                  },
+                  {
+                    "key": "ETag",
+                    "value": "W/\"123-apdhkq2N/gqli/NWtBJ/L6DLb84\""
+                  },
+                  {
+                    "key": "Date",
+                    "value": "Wed, 25 Feb 2026 21:10:28 GMT"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Keep-Alive",
+                    "value": "timeout=5"
+                  }
+                ],
+                "cookie": [],
+                "body": "{\n    \"ok\": true,\n    \"data\": {\n        \"name\": \"Class C\",\n        \"capacity\": 1,\n        \"resources\": [\n            \"r1\",\n            \"r2\",\n            \"r3\"\n        ],\n        \"createdBy\": \"699c58c1e9172adfb4b3762b\",\n        \"schoolId\": \"699d6961c2be0ad8bdce930e\",\n        \"createdAt\": \"2026-02-25T21:10:28.073Z\",\n        \"updatedAt\": \"2026-02-25T21:10:28.073Z\",\n        \"id\": \"699f6544bd8ab41b3d44f713\"\n    },\n    \"errors\": [],\n    \"message\": \"\"\n}"
+              }
+            ]
+          },
+          {
+            "name": "getClassroom",
+            "request": {
+              "auth": {
+                "type": "bearer",
+                "bearer": [
+                  {
+                    "key": "token",
+                    "value": "{{AUTH_TOKEN}}",
+                    "type": "string"
+                  }
+                ]
+              },
+              "method": "GET",
+              "header": [],
+              "url": {
+                "raw": "{{BASE_URL}}/api/classroom/getClassroom?id=699d9c280f1da4c4360405dc",
+                "host": [
+                  "{{BASE_URL}}"
+                ],
+                "path": [
+                  "api",
+                  "classroom",
+                  "getClassroom"
+                ],
+                "query": [
+                  {
+                    "key": "id",
+                    "value": "699d9c280f1da4c4360405dc"
+                  }
+                ]
+              }
+            },
+            "response": [
+              {
+                "name": "[401]",
+                "originalRequest": {
+                  "method": "GET",
+                  "header": [],
+                  "url": {
+                    "raw": "{{BASE_URL}}/api/classroom/getClassroom?id=699d9c280f1da4c4360405dc",
+                    "host": [
+                      "{{BASE_URL}}"
+                    ],
+                    "path": [
+                      "api",
+                      "classroom",
+                      "getClassroom"
+                    ],
+                    "query": [
+                      {
+                        "key": "id",
+                        "value": "699d9c280f1da4c4360405dc"
+                      }
+                    ]
+                  }
+                },
+                "status": "Unauthorized",
+                "code": 401,
+                "_postman_previewlanguage": null,
+                "header": [
+                  {
+                    "key": "X-Powered-By",
+                    "value": "Express"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json; charset=utf-8"
+                  },
+                  {
+                    "key": "Content-Length",
+                    "value": "59"
+                  },
+                  {
+                    "key": "ETag",
+                    "value": "W/\"3b-QGrm7INQ/df7Cyw7zzzwTNm6Fvk\""
+                  },
+                  {
+                    "key": "Date",
+                    "value": "Wed, 25 Feb 2026 21:08:13 GMT"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Keep-Alive",
+                    "value": "timeout=5"
+                  }
+                ],
+                "cookie": [],
+                "body": "{\n    \"ok\": false,\n    \"data\": {},\n    \"errors\": [],\n    \"message\": \"Unauthorized\"\n}"
+              },
+              {
+                "name": "[200]",
+                "originalRequest": {
+                  "method": "GET",
+                  "header": [],
+                  "url": {
+                    "raw": "{{BASE_URL}}/api/classroom/getClassroom?id=699d9c280f1da4c4360405dc",
+                    "host": [
+                      "{{BASE_URL}}"
+                    ],
+                    "path": [
+                      "api",
+                      "classroom",
+                      "getClassroom"
+                    ],
+                    "query": [
+                      {
+                        "key": "id",
+                        "value": "699d9c280f1da4c4360405dc"
+                      }
+                    ]
+                  }
+                },
+                "status": "OK",
+                "code": 200,
+                "_postman_previewlanguage": null,
+                "header": [
+                  {
+                    "key": "X-Powered-By",
+                    "value": "Express"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json; charset=utf-8"
+                  },
+                  {
+                    "key": "Content-Length",
+                    "value": "296"
+                  },
+                  {
+                    "key": "ETag",
+                    "value": "W/\"128-18gUcrmvd+5OmZ5ls3Orb/uO0g0\""
+                  },
+                  {
+                    "key": "Date",
+                    "value": "Wed, 25 Feb 2026 21:11:46 GMT"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Keep-Alive",
+                    "value": "timeout=5"
+                  }
+                ],
+                "cookie": [],
+                "body": "{\n    \"ok\": true,\n    \"data\": {\n        \"name\": \"Class A\",\n        \"capacity\": 1,\n        \"resources\": [\n            \"r1\",\n            \"r2\",\n            \"r3\",\n            \"r1\"\n        ],\n        \"createdBy\": \"699c58c1e9172adfb4b3762b\",\n        \"schoolId\": \"699d6961c2be0ad8bdce930e\",\n        \"createdAt\": \"2026-02-24T12:40:08.320Z\",\n        \"updatedAt\": \"2026-02-24T12:40:08.320Z\",\n        \"id\": \"699d9c280f1da4c4360405dc\"\n    },\n    \"errors\": [],\n    \"message\": \"\"\n}"
+              }
+            ]
+          },
+          {
+            "name": "list classrooms",
+            "request": {
+              "auth": {
+                "type": "bearer",
+                "bearer": [
+                  {
+                    "key": "token",
+                    "value": "{{AUTH_TOKEN}}",
+                    "type": "string"
+                  }
+                ]
+              },
+              "method": "GET",
+              "header": [],
+              "url": {
+                "raw": "{{BASE_URL}}/api/classroom/listClassrooms?page=1&limit=2",
+                "host": [
+                  "{{BASE_URL}}"
+                ],
+                "path": [
+                  "api",
+                  "classroom",
+                  "listClassrooms"
+                ],
+                "query": [
+                  {
+                    "key": "page",
+                    "value": "1"
+                  },
+                  {
+                    "key": "limit",
+                    "value": "2"
+                  },
+                  {
+                    "key": "schoolId",
+                    "value": "abc",
+                    "disabled": true
+                  }
+                ]
+              }
+            },
+            "response": [
+              {
+                "name": "[401]",
+                "originalRequest": {
+                  "method": "GET",
+                  "header": [],
+                  "url": {
+                    "raw": "{{BASE_URL}}/api/classroom/listClassrooms?page=1&limit=2",
+                    "host": [
+                      "{{BASE_URL}}"
+                    ],
+                    "path": [
+                      "api",
+                      "classroom",
+                      "listClassrooms"
+                    ],
+                    "query": [
+                      {
+                        "key": "page",
+                        "value": "1"
+                      },
+                      {
+                        "key": "limit",
+                        "value": "2"
+                      },
+                      {
+                        "key": "schoolId",
+                        "value": "abc",
+                        "disabled": true
+                      }
+                    ]
+                  }
+                },
+                "status": "Unauthorized",
+                "code": 401,
+                "_postman_previewlanguage": null,
+                "header": [
+                  {
+                    "key": "X-Powered-By",
+                    "value": "Express"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json; charset=utf-8"
+                  },
+                  {
+                    "key": "Content-Length",
+                    "value": "59"
+                  },
+                  {
+                    "key": "ETag",
+                    "value": "W/\"3b-QGrm7INQ/df7Cyw7zzzwTNm6Fvk\""
+                  },
+                  {
+                    "key": "Date",
+                    "value": "Wed, 25 Feb 2026 21:08:38 GMT"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Keep-Alive",
+                    "value": "timeout=5"
+                  }
+                ],
+                "cookie": [],
+                "body": "{\n    \"ok\": false,\n    \"data\": {},\n    \"errors\": [],\n    \"message\": \"Unauthorized\"\n}"
+              },
+              {
+                "name": "[200]",
+                "originalRequest": {
+                  "method": "GET",
+                  "header": [],
+                  "url": {
+                    "raw": "{{BASE_URL}}/api/classroom/listClassrooms?page=1&limit=2",
+                    "host": [
+                      "{{BASE_URL}}"
+                    ],
+                    "path": [
+                      "api",
+                      "classroom",
+                      "listClassrooms"
+                    ],
+                    "query": [
+                      {
+                        "key": "page",
+                        "value": "1"
+                      },
+                      {
+                        "key": "limit",
+                        "value": "2"
+                      },
+                      {
+                        "key": "schoolId",
+                        "value": "abc",
+                        "disabled": true
+                      }
+                    ]
+                  }
+                },
+                "status": "OK",
+                "code": 200,
+                "_postman_previewlanguage": null,
+                "header": [
+                  {
+                    "key": "X-Powered-By",
+                    "value": "Express"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json; charset=utf-8"
+                  },
+                  {
+                    "key": "Content-Length",
+                    "value": "570"
+                  },
+                  {
+                    "key": "ETag",
+                    "value": "W/\"23a-23wdJPLL7xCbEZMIxgOjbgd546g\""
+                  },
+                  {
+                    "key": "Date",
+                    "value": "Wed, 25 Feb 2026 21:12:00 GMT"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Keep-Alive",
+                    "value": "timeout=5"
+                  }
+                ],
+                "cookie": [],
+                "body": "{\n    \"ok\": true,\n    \"data\": {\n        \"records\": [\n            {\n                \"name\": \"Boys School 10\",\n                \"capacity\": 1,\n                \"resources\": [\n                    \"r1\",\n                    \"r2\"\n                ],\n                \"createdBy\": \"699c58c1e9172adfb4b3762b\",\n                \"schoolId\": \"699d6961c2be0ad8bdce930e\",\n                \"createdAt\": \"2026-02-24T12:39:18.789Z\",\n                \"updatedAt\": \"2026-02-24T12:39:18.789Z\",\n                \"id\": \"699d9bf60f1da4c4360405d6\"\n            },\n            {\n                \"name\": \"Class A\",\n                \"capacity\": 1,\n                \"resources\": [\n                    \"r1\",\n                    \"r2\",\n                    \"r3\",\n                    \"r1\"\n                ],\n                \"createdBy\": \"699c58c1e9172adfb4b3762b\",\n                \"schoolId\": \"699d6961c2be0ad8bdce930e\",\n                \"createdAt\": \"2026-02-24T12:40:08.320Z\",\n                \"updatedAt\": \"2026-02-24T12:40:08.320Z\",\n                \"id\": \"699d9c280f1da4c4360405dc\"\n            }\n        ],\n        \"total\": 4\n    },\n    \"errors\": [],\n    \"message\": \"\"\n}"
+              }
+            ]
+          },
+          {
+            "name": "update classroom",
+            "request": {
+              "auth": {
+                "type": "bearer",
+                "bearer": [
+                  {
+                    "key": "token",
+                    "value": "{{AUTH_TOKEN}}",
+                    "type": "string"
+                  }
+                ]
+              },
+              "method": "PATCH",
+              "header": [],
+              "body": {
+                "mode": "raw",
+                "raw": "{\n    \"id\": \"699f6544bd8ab41b3d44f713\",\n    \"name\": \"Class C  \",\n    \"capacity\": null,\n    \"resources\": [\n        \"r1\",\n        \"r2\",\n        \"r3\"\n    ]\n}",
+                "options": {
+                  "raw": {
+                    "language": "json"
+                  }
+                }
+              },
+              "url": {
+                "raw": "{{BASE_URL}}/api/classroom/updateClassroom",
+                "host": [
+                  "{{BASE_URL}}"
+                ],
+                "path": [
+                  "api",
+                  "classroom",
+                  "updateClassroom"
+                ]
+              }
+            },
+            "response": [
+              {
+                "name": "[401]",
+                "originalRequest": {
+                  "method": "PATCH",
+                  "header": [],
+                  "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"id\": \"699daf29a3f046ccf7e53573\",\n    \"name\": \"Class C  \",\n    \"capacity\": null,\n    \"resources\": [\n        \"r1\",\n        \"r2\",\n        \"r3\"\n    ]\n}",
+                    "options": {
+                      "raw": {
+                        "language": "json"
+                      }
+                    }
+                  },
+                  "url": {
+                    "raw": "{{BASE_URL}}/api/classroom/updateClassroom",
+                    "host": [
+                      "{{BASE_URL}}"
+                    ],
+                    "path": [
+                      "api",
+                      "classroom",
+                      "updateClassroom"
+                    ]
+                  }
+                },
+                "status": "Unauthorized",
+                "code": 401,
+                "_postman_previewlanguage": null,
+                "header": [
+                  {
+                    "key": "X-Powered-By",
+                    "value": "Express"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json; charset=utf-8"
+                  },
+                  {
+                    "key": "Content-Length",
+                    "value": "59"
+                  },
+                  {
+                    "key": "ETag",
+                    "value": "W/\"3b-QGrm7INQ/df7Cyw7zzzwTNm6Fvk\""
+                  },
+                  {
+                    "key": "Date",
+                    "value": "Wed, 25 Feb 2026 21:09:19 GMT"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Keep-Alive",
+                    "value": "timeout=5"
+                  }
+                ],
+                "cookie": [],
+                "body": "{\n    \"ok\": false,\n    \"data\": {},\n    \"errors\": [],\n    \"message\": \"Unauthorized\"\n}"
+              },
+              {
+                "name": "[404]",
+                "originalRequest": {
+                  "method": "PATCH",
+                  "header": [],
+                  "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"id\": \"699daf29a3f046ccf7e53573\",\n    \"name\": \"Class C  \",\n    \"capacity\": null,\n    \"resources\": [\n        \"r1\",\n        \"r2\",\n        \"r3\"\n    ]\n}",
+                    "options": {
+                      "raw": {
+                        "language": "json"
+                      }
+                    }
+                  },
+                  "url": {
+                    "raw": "{{BASE_URL}}/api/classroom/updateClassroom",
+                    "host": [
+                      "{{BASE_URL}}"
+                    ],
+                    "path": [
+                      "api",
+                      "classroom",
+                      "updateClassroom"
+                    ]
+                  }
+                },
+                "status": "Not Found",
+                "code": 404,
+                "_postman_previewlanguage": null,
+                "header": [
+                  {
+                    "key": "X-Powered-By",
+                    "value": "Express"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json; charset=utf-8"
+                  },
+                  {
+                    "key": "Content-Length",
+                    "value": "66"
+                  },
+                  {
+                    "key": "ETag",
+                    "value": "W/\"42-k0ftH71Nh93c9cZBucJ+DLNS2Gs\""
+                  },
+                  {
+                    "key": "Date",
+                    "value": "Wed, 25 Feb 2026 21:12:26 GMT"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Keep-Alive",
+                    "value": "timeout=5"
+                  }
+                ],
+                "cookie": [],
+                "body": "{\n    \"ok\": false,\n    \"data\": {},\n    \"errors\": [],\n    \"message\": \"Classroom not found\"\n}"
+              },
+              {
+                "name": "[200]",
+                "originalRequest": {
+                  "method": "PATCH",
+                  "header": [],
+                  "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"id\": \"699f6544bd8ab41b3d44f713\",\n    \"name\": \"Class C  \",\n    \"capacity\": null,\n    \"resources\": [\n        \"r1\",\n        \"r2\",\n        \"r3\"\n    ]\n}",
+                    "options": {
+                      "raw": {
+                        "language": "json"
+                      }
+                    }
+                  },
+                  "url": {
+                    "raw": "{{BASE_URL}}/api/classroom/updateClassroom",
+                    "host": [
+                      "{{BASE_URL}}"
+                    ],
+                    "path": [
+                      "api",
+                      "classroom",
+                      "updateClassroom"
+                    ]
+                  }
+                },
+                "status": "OK",
+                "code": 200,
+                "_postman_previewlanguage": null,
+                "header": [
+                  {
+                    "key": "X-Powered-By",
+                    "value": "Express"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json; charset=utf-8"
+                  },
+                  {
+                    "key": "Content-Length",
+                    "value": "294"
+                  },
+                  {
+                    "key": "ETag",
+                    "value": "W/\"126-KUGnRizRqQnM5IQAJCdvQK+VDhw\""
+                  },
+                  {
+                    "key": "Date",
+                    "value": "Wed, 25 Feb 2026 21:14:03 GMT"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Keep-Alive",
+                    "value": "timeout=5"
+                  }
+                ],
+                "cookie": [],
+                "body": "{\n    \"ok\": true,\n    \"data\": {\n        \"name\": \"Class C\",\n        \"capacity\": null,\n        \"resources\": [\n            \"r1\",\n            \"r2\",\n            \"r3\"\n        ],\n        \"createdBy\": \"699c58c1e9172adfb4b3762b\",\n        \"schoolId\": \"699d6961c2be0ad8bdce930e\",\n        \"createdAt\": \"2026-02-25T21:10:28.073Z\",\n        \"updatedAt\": \"2026-02-25T21:14:03.233Z\",\n        \"id\": \"699f6544bd8ab41b3d44f713\"\n    },\n    \"errors\": [],\n    \"message\": \"\"\n}"
+              }
+            ]
+          },
+          {
+            "name": "delete classroom",
+            "request": {
+              "auth": {
+                "type": "bearer",
+                "bearer": [
+                  {
+                    "key": "token",
+                    "value": "{{AUTH_TOKEN}}",
+                    "type": "string"
+                  }
+                ]
+              },
+              "method": "DELETE",
+              "header": [],
+              "body": {
+                "mode": "raw",
+                "raw": "",
+                "options": {
+                  "raw": {
+                    "language": "json"
+                  }
+                }
+              },
+              "url": {
+                "raw": "{{BASE_URL}}/api/classroom/deleteClassroom?id=699f6544bd8ab41b3d44f713",
+                "host": [
+                  "{{BASE_URL}}"
+                ],
+                "path": [
+                  "api",
+                  "classroom",
+                  "deleteClassroom"
+                ],
+                "query": [
+                  {
+                    "key": "id",
+                    "value": "699f6544bd8ab41b3d44f713"
+                  }
+                ]
+              }
+            },
+            "response": [
+              {
+                "name": "[401]",
+                "originalRequest": {
+                  "method": "DELETE",
+                  "header": [],
+                  "body": {
+                    "mode": "raw",
+                    "raw": "",
+                    "options": {
+                      "raw": {
+                        "language": "json"
+                      }
+                    }
+                  },
+                  "url": {
+                    "raw": "{{BASE_URL}}/api/classroom/deleteClassroom?id=699daf29a3f046ccf7e53573",
+                    "host": [
+                      "{{BASE_URL}}"
+                    ],
+                    "path": [
+                      "api",
+                      "classroom",
+                      "deleteClassroom"
+                    ],
+                    "query": [
+                      {
+                        "key": "id",
+                        "value": "699daf29a3f046ccf7e53573"
+                      }
+                    ]
+                  }
+                },
+                "status": "Unauthorized",
+                "code": 401,
+                "_postman_previewlanguage": null,
+                "header": [
+                  {
+                    "key": "X-Powered-By",
+                    "value": "Express"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json; charset=utf-8"
+                  },
+                  {
+                    "key": "Content-Length",
+                    "value": "59"
+                  },
+                  {
+                    "key": "ETag",
+                    "value": "W/\"3b-QGrm7INQ/df7Cyw7zzzwTNm6Fvk\""
+                  },
+                  {
+                    "key": "Date",
+                    "value": "Wed, 25 Feb 2026 21:09:40 GMT"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Keep-Alive",
+                    "value": "timeout=5"
+                  }
+                ],
+                "cookie": [],
+                "body": "{\n    \"ok\": false,\n    \"data\": {},\n    \"errors\": [],\n    \"message\": \"Unauthorized\"\n}"
+              },
+              {
+                "name": "[404]",
+                "originalRequest": {
+                  "method": "DELETE",
+                  "header": [],
+                  "body": {
+                    "mode": "raw",
+                    "raw": "",
+                    "options": {
+                      "raw": {
+                        "language": "json"
+                      }
+                    }
+                  },
+                  "url": {
+                    "raw": "{{BASE_URL}}/api/classroom/deleteClassroom?id=699daf29a3f046ccf7e53573",
+                    "host": [
+                      "{{BASE_URL}}"
+                    ],
+                    "path": [
+                      "api",
+                      "classroom",
+                      "deleteClassroom"
+                    ],
+                    "query": [
+                      {
+                        "key": "id",
+                        "value": "699daf29a3f046ccf7e53573"
+                      }
+                    ]
+                  }
+                },
+                "status": "Not Found",
+                "code": 404,
+                "_postman_previewlanguage": null,
+                "header": [
+                  {
+                    "key": "X-Powered-By",
+                    "value": "Express"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json; charset=utf-8"
+                  },
+                  {
+                    "key": "Content-Length",
+                    "value": "66"
+                  },
+                  {
+                    "key": "ETag",
+                    "value": "W/\"42-k0ftH71Nh93c9cZBucJ+DLNS2Gs\""
+                  },
+                  {
+                    "key": "Date",
+                    "value": "Wed, 25 Feb 2026 21:12:43 GMT"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Keep-Alive",
+                    "value": "timeout=5"
+                  }
+                ],
+                "cookie": [],
+                "body": "{\n    \"ok\": false,\n    \"data\": {},\n    \"errors\": [],\n    \"message\": \"Classroom not found\"\n}"
+              },
+              {
+                "name": "[200]",
+                "originalRequest": {
+                  "method": "DELETE",
+                  "header": [],
+                  "body": {
+                    "mode": "raw",
+                    "raw": "",
+                    "options": {
+                      "raw": {
+                        "language": "json"
+                      }
+                    }
+                  },
+                  "url": {
+                    "raw": "{{BASE_URL}}/api/classroom/deleteClassroom?id=699f6544bd8ab41b3d44f713",
+                    "host": [
+                      "{{BASE_URL}}"
+                    ],
+                    "path": [
+                      "api",
+                      "classroom",
+                      "deleteClassroom"
+                    ],
+                    "query": [
+                      {
+                        "key": "id",
+                        "value": "699f6544bd8ab41b3d44f713"
+                      }
+                    ]
+                  }
+                },
+                "status": "OK",
+                "code": 200,
+                "_postman_previewlanguage": null,
+                "header": [
+                  {
+                    "key": "X-Powered-By",
+                    "value": "Express"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json; charset=utf-8"
+                  },
+                  {
+                    "key": "Content-Length",
+                    "value": "46"
+                  },
+                  {
+                    "key": "ETag",
+                    "value": "W/\"2e-aTovcSdKccVyck+FV6HREsBPP6M\""
+                  },
+                  {
+                    "key": "Date",
+                    "value": "Wed, 25 Feb 2026 21:14:35 GMT"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Keep-Alive",
+                    "value": "timeout=5"
+                  }
+                ],
+                "cookie": [],
+                "body": "{\n    \"ok\": true,\n    \"data\": {},\n    \"errors\": [],\n    \"message\": \"\"\n}"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "student",
+        "item": [
+          {
+            "name": "add student",
+            "request": {
+              "auth": {
+                "type": "bearer",
+                "bearer": [
+                  {
+                    "key": "token",
+                    "value": "{{AUTH_TOKEN}}",
+                    "type": "string"
+                  }
+                ]
+              },
+              "method": "POST",
+              "header": [],
+              "body": {
+                "mode": "raw",
+                "raw": "{\n    \"firstName\": \" first \",\n    \"lastName\": \" last \",\n    \"email\": \"abc-004@test.com\",\n    \"phone\": \"+2348122270000\",\n    \"gender\": \"M\",\n    \"dateOfBirth\": \"2025-01-01\",\n    \"enrollmentDate\": \"2026-02-12\",\n    \"classroomId\": \"699da0f104fbab9906717e8a\",\n    \"schoolId\": \"699d6961c2be0ad8bdce930e\"\n}",
+                "options": {
+                  "raw": {
+                    "language": "json"
+                  }
+                }
+              },
+              "url": {
+                "raw": "{{BASE_URL}}/api/student/createStudent",
+                "host": [
+                  "{{BASE_URL}}"
+                ],
+                "path": [
+                  "api",
+                  "student",
+                  "createStudent"
+                ]
+              }
+            },
+            "response": [
+              {
+                "name": "[200]",
+                "originalRequest": {
+                  "method": "POST",
+                  "header": [],
+                  "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"firstName\": \" first \",\n    \"lastName\": \" last \",\n    \"email\": \"abc-004@test.com\",\n    \"phone\": \"+2348122270000\",\n    \"gender\": \"M\",\n    \"dateOfBirth\": \"2025-01-01\",\n    \"enrollmentDate\": \"2026-02-12\",\n    \"classroomId\": \"699da0f104fbab9906717e8a\",\n    \"schoolId\": \"699d6961c2be0ad8bdce930e\"\n}",
+                    "options": {
+                      "raw": {
+                        "language": "json"
+                      }
+                    }
+                  },
+                  "url": {
+                    "raw": "{{BASE_URL}}/api/student/createStudent",
+                    "host": [
+                      "{{BASE_URL}}"
+                    ],
+                    "path": [
+                      "api",
+                      "student",
+                      "createStudent"
+                    ]
+                  }
+                },
+                "status": "OK",
+                "code": 200,
+                "_postman_previewlanguage": null,
+                "header": [
+                  {
+                    "key": "X-Powered-By",
+                    "value": "Express"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json; charset=utf-8"
+                  },
+                  {
+                    "key": "Content-Length",
+                    "value": "479"
+                  },
+                  {
+                    "key": "ETag",
+                    "value": "W/\"1df-ozlDi+qLlG1ZtL5QzNVxSr1Iv1o\""
+                  },
+                  {
+                    "key": "Date",
+                    "value": "Wed, 25 Feb 2026 21:16:45 GMT"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Keep-Alive",
+                    "value": "timeout=5"
+                  }
+                ],
+                "cookie": [],
+                "body": "{\n    \"ok\": true,\n    \"data\": {\n        \"firstName\": \"first\",\n        \"lastName\": \"last\",\n        \"email\": \"abc-004@test.com\",\n        \"phone\": \"+2348122270000\",\n        \"gender\": \"M\",\n        \"dateOfBirth\": \"2025-01-01T00:00:00.000Z\",\n        \"enrollmentDate\": \"2026-02-12T00:00:00.000Z\",\n        \"status\": \"ACTIVE\",\n        \"classroomId\": \"699da0f104fbab9906717e8a\",\n        \"schoolId\": \"699d6961c2be0ad8bdce930e\",\n        \"createdBy\": \"699c58c1e9172adfb4b3762b\",\n        \"createdAt\": \"2026-02-25T21:16:45.686Z\",\n        \"updatedAt\": \"2026-02-25T21:16:45.686Z\",\n        \"id\": \"699f66bd8ce2bce2c92594af\"\n    },\n    \"errors\": [],\n    \"message\": \"\"\n}"
+              },
+              {
+                "name": "[409]",
+                "originalRequest": {
+                  "method": "POST",
+                  "header": [],
+                  "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"firstName\": \" first \",\n    \"lastName\": \" last \",\n    \"email\": \"abc-003@test.com\",\n    \"phone\": \"+2348122270000\",\n    \"gender\": \"M\",\n    \"dateOfBirth\": \"2025-01-01\",\n    \"enrollmentDate\": \"2026-02-12\",\n    \"classroomId\": \"699da0f104fbab9906717e8a\",\n    \"schoolId\": \"699d6961c2be0ad8bdce930e\"\n}",
+                    "options": {
+                      "raw": {
+                        "language": "json"
+                      }
+                    }
+                  },
+                  "url": {
+                    "raw": "{{BASE_URL}}/api/student/createStudent",
+                    "host": [
+                      "{{BASE_URL}}"
+                    ],
+                    "path": [
+                      "api",
+                      "student",
+                      "createStudent"
+                    ]
+                  }
+                },
+                "status": "Conflict",
+                "code": 409,
+                "_postman_previewlanguage": null,
+                "header": [
+                  {
+                    "key": "X-Powered-By",
+                    "value": "Express"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json; charset=utf-8"
+                  },
+                  {
+                    "key": "Content-Length",
+                    "value": "68"
+                  },
+                  {
+                    "key": "ETag",
+                    "value": "W/\"44-jN+7YxgPFjD1Hrjkl2nmcuWd/lc\""
+                  },
+                  {
+                    "key": "Date",
+                    "value": "Wed, 25 Feb 2026 21:15:04 GMT"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Keep-Alive",
+                    "value": "timeout=5"
+                  }
+                ],
+                "cookie": [],
+                "body": "{\n    \"ok\": false,\n    \"data\": {},\n    \"errors\": [],\n    \"message\": \"Student already exist\"\n}"
+              },
+              {
+                "name": "[401]",
+                "originalRequest": {
+                  "method": "POST",
+                  "header": [],
+                  "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"firstName\": \" first \",\n    \"lastName\": \" last \",\n    \"email\": \"abc-004@test.com\",\n    \"phone\": \"+2348122270000\",\n    \"gender\": \"M\",\n    \"dateOfBirth\": \"2025-01-01\",\n    \"enrollmentDate\": \"2026-02-12\",\n    \"classroomId\": \"699da0f104fbab9906717e8a\",\n    \"schoolId\": \"699d6961c2be0ad8bdce930e\"\n}",
+                    "options": {
+                      "raw": {
+                        "language": "json"
+                      }
+                    }
+                  },
+                  "url": {
+                    "raw": "{{BASE_URL}}/api/student/createStudent",
+                    "host": [
+                      "{{BASE_URL}}"
+                    ],
+                    "path": [
+                      "api",
+                      "student",
+                      "createStudent"
+                    ]
+                  }
+                },
+                "status": "Unauthorized",
+                "code": 401,
+                "_postman_previewlanguage": null,
+                "header": [
+                  {
+                    "key": "X-Powered-By",
+                    "value": "Express"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json; charset=utf-8"
+                  },
+                  {
+                    "key": "Content-Length",
+                    "value": "59"
+                  },
+                  {
+                    "key": "ETag",
+                    "value": "W/\"3b-QGrm7INQ/df7Cyw7zzzwTNm6Fvk\""
+                  },
+                  {
+                    "key": "Date",
+                    "value": "Wed, 25 Feb 2026 21:17:25 GMT"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Keep-Alive",
+                    "value": "timeout=5"
+                  }
+                ],
+                "cookie": [],
+                "body": "{\n    \"ok\": false,\n    \"data\": {},\n    \"errors\": [],\n    \"message\": \"Unauthorized\"\n}"
+              }
+            ]
+          },
+          {
+            "name": "get student",
+            "request": {
+              "auth": {
+                "type": "bearer",
+                "bearer": [
+                  {
+                    "key": "token",
+                    "value": "{{AUTH_TOKEN}}",
+                    "type": "string"
+                  }
+                ]
+              },
+              "method": "GET",
+              "header": [],
+              "url": {
+                "raw": "{{BASE_URL}}/api/student/getStudent?id=699dd3cabf445c136e233704",
+                "host": [
+                  "{{BASE_URL}}"
+                ],
+                "path": [
+                  "api",
+                  "student",
+                  "getStudent"
+                ],
+                "query": [
+                  {
+                    "key": "id",
+                    "value": "699dd3cabf445c136e233704"
+                  }
+                ]
+              }
+            },
+            "response": [
+              {
+                "name": "[200]",
+                "originalRequest": {
+                  "method": "GET",
+                  "header": [],
+                  "url": {
+                    "raw": "{{BASE_URL}}/api/student/getStudent?id=699dd3cabf445c136e233704",
+                    "host": [
+                      "{{BASE_URL}}"
+                    ],
+                    "path": [
+                      "api",
+                      "student",
+                      "getStudent"
+                    ],
+                    "query": [
+                      {
+                        "key": "id",
+                        "value": "699dd3cabf445c136e233704"
+                      }
+                    ]
+                  }
+                },
+                "status": "OK",
+                "code": 200,
+                "_postman_previewlanguage": null,
+                "header": [
+                  {
+                    "key": "X-Powered-By",
+                    "value": "Express"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json; charset=utf-8"
+                  },
+                  {
+                    "key": "Content-Length",
+                    "value": "479"
+                  },
+                  {
+                    "key": "ETag",
+                    "value": "W/\"1df-P2kHBbWqmSgSO8T/HDo+gSqVRDY\""
+                  },
+                  {
+                    "key": "Date",
+                    "value": "Wed, 25 Feb 2026 21:15:17 GMT"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Keep-Alive",
+                    "value": "timeout=5"
+                  }
+                ],
+                "cookie": [],
+                "body": "{\n    \"ok\": true,\n    \"data\": {\n        \"firstName\": \"first\",\n        \"lastName\": \"last\",\n        \"email\": \"abc-002@test.com\",\n        \"phone\": \"+2348122270000\",\n        \"gender\": \"M\",\n        \"dateOfBirth\": \"2025-01-01T00:00:00.000Z\",\n        \"enrollmentDate\": \"2026-02-12T00:00:00.000Z\",\n        \"status\": \"ACTIVE\",\n        \"classroomId\": \"699da0f104fbab9906717e8a\",\n        \"schoolId\": \"699d6961c2be0ad8bdce930e\",\n        \"createdBy\": \"699c58c1e9172adfb4b3762b\",\n        \"createdAt\": \"2026-02-24T16:37:30.161Z\",\n        \"updatedAt\": \"2026-02-24T16:37:30.161Z\",\n        \"id\": \"699dd3cabf445c136e233704\"\n    },\n    \"errors\": [],\n    \"message\": \"\"\n}"
+              },
+              {
+                "name": "[401]",
+                "originalRequest": {
+                  "method": "GET",
+                  "header": [],
+                  "url": {
+                    "raw": "{{BASE_URL}}/api/student/getStudent?id=699dd3cabf445c136e233704",
+                    "host": [
+                      "{{BASE_URL}}"
+                    ],
+                    "path": [
+                      "api",
+                      "student",
+                      "getStudent"
+                    ],
+                    "query": [
+                      {
+                        "key": "id",
+                        "value": "699dd3cabf445c136e233704"
+                      }
+                    ]
+                  }
+                },
+                "status": "Unauthorized",
+                "code": 401,
+                "_postman_previewlanguage": null,
+                "header": [
+                  {
+                    "key": "X-Powered-By",
+                    "value": "Express"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json; charset=utf-8"
+                  },
+                  {
+                    "key": "Content-Length",
+                    "value": "59"
+                  },
+                  {
+                    "key": "ETag",
+                    "value": "W/\"3b-QGrm7INQ/df7Cyw7zzzwTNm6Fvk\""
+                  },
+                  {
+                    "key": "Date",
+                    "value": "Wed, 25 Feb 2026 21:17:52 GMT"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Keep-Alive",
+                    "value": "timeout=5"
+                  }
+                ],
+                "cookie": [],
+                "body": "{\n    \"ok\": false,\n    \"data\": {},\n    \"errors\": [],\n    \"message\": \"Unauthorized\"\n}"
+              }
+            ]
+          },
+          {
+            "name": "list students",
+            "request": {
+              "auth": {
+                "type": "bearer",
+                "bearer": [
+                  {
+                    "key": "token",
+                    "value": "{{AUTH_TOKEN}}",
+                    "type": "string"
+                  }
+                ]
+              },
+              "method": "GET",
+              "header": [],
+              "url": {
+                "raw": "http://localhost:5111/api/student/listStudents?page=1&limit=2",
+                "protocol": "http",
+                "host": [
+                  "localhost"
+                ],
+                "port": "5111",
+                "path": [
+                  "api",
+                  "student",
+                  "listStudents"
+                ],
+                "query": [
+                  {
+                    "key": "page",
+                    "value": "1"
+                  },
+                  {
+                    "key": "limit",
+                    "value": "2"
+                  }
+                ]
+              }
+            },
+            "response": [
+              {
+                "name": "[200]",
+                "originalRequest": {
+                  "method": "GET",
+                  "header": [],
+                  "url": {
+                    "raw": "{{BASE_URL}}/api/student/listStudents?page=1&limit=2",
+                    "host": [
+                      "{{BASE_URL}}"
+                    ],
+                    "path": [
+                      "api",
+                      "student",
+                      "listStudents"
+                    ],
+                    "query": [
+                      {
+                        "key": "page",
+                        "value": "1"
+                      },
+                      {
+                        "key": "limit",
+                        "value": "2"
+                      }
+                    ]
+                  }
+                },
+                "status": "OK",
+                "code": 200,
+                "_postman_previewlanguage": null,
+                "header": [
+                  {
+                    "key": "X-Powered-By",
+                    "value": "Express"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json; charset=utf-8"
+                  },
+                  {
+                    "key": "Content-Length",
+                    "value": "898"
+                  },
+                  {
+                    "key": "ETag",
+                    "value": "W/\"382-gNjQx72sW/uRSfOvpUQ18NATiPw\""
+                  },
+                  {
+                    "key": "Date",
+                    "value": "Wed, 25 Feb 2026 21:15:35 GMT"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Keep-Alive",
+                    "value": "timeout=5"
+                  }
+                ],
+                "cookie": [],
+                "body": "{\n    \"ok\": true,\n    \"data\": {\n        \"records\": [\n            {\n                \"firstName\": \"first\",\n                \"lastName\": \"last\",\n                \"email\": \"abc-003@test.com\",\n                \"phone\": \"+2348122270000\",\n                \"gender\": \"M\",\n                \"dateOfBirth\": \"2025-01-01T00:00:00.000Z\",\n                \"enrollmentDate\": \"2026-02-12T00:00:00.000Z\",\n                \"status\": \"ACTIVE\",\n                \"schoolId\": \"699d6435001486d4e122d677\",\n                \"createdBy\": \"699c58c1e9172adfb4b3762b\",\n                \"createdAt\": \"2026-02-24T23:35:22.183Z\",\n                \"updatedAt\": \"2026-02-24T23:35:22.183Z\",\n                \"id\": \"699e35ba52342e0f810ec4be\"\n            },\n            {\n                \"firstName\": \"first\",\n                \"lastName\": \"last\",\n                \"email\": \"abc-001@test.com\",\n                \"phone\": \"+2348122270000\",\n                \"gender\": \"M\",\n                \"dateOfBirth\": \"2025-01-01T00:00:00.000Z\",\n                \"enrollmentDate\": \"2026-02-12T00:00:00.000Z\",\n                \"status\": \"ACTIVE\",\n                \"classroomId\": \"699da0f104fbab9906717e8a\",\n                \"schoolId\": \"699d6961c2be0ad8bdce930e\",\n                \"createdBy\": \"699c58c1e9172adfb4b3762b\",\n                \"createdAt\": \"2026-02-24T16:35:17.128Z\",\n                \"updatedAt\": \"2026-02-24T16:35:17.128Z\",\n                \"id\": \"699dd3454b6d4d1ca7546c30\"\n            }\n        ],\n        \"total\": 4\n    },\n    \"errors\": [],\n    \"message\": \"\"\n}"
+              },
+              {
+                "name": "[401]",
+                "originalRequest": {
+                  "method": "GET",
+                  "header": [],
+                  "url": {
+                    "raw": "{{BASE_URL}}/api/student/listStudents?page=1&limit=2",
+                    "host": [
+                      "{{BASE_URL}}"
+                    ],
+                    "path": [
+                      "api",
+                      "student",
+                      "listStudents"
+                    ],
+                    "query": [
+                      {
+                        "key": "page",
+                        "value": "1"
+                      },
+                      {
+                        "key": "limit",
+                        "value": "2"
+                      }
+                    ]
+                  }
+                },
+                "status": "Unauthorized",
+                "code": 401,
+                "_postman_previewlanguage": null,
+                "header": [
+                  {
+                    "key": "X-Powered-By",
+                    "value": "Express"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json; charset=utf-8"
+                  },
+                  {
+                    "key": "Content-Length",
+                    "value": "59"
+                  },
+                  {
+                    "key": "ETag",
+                    "value": "W/\"3b-QGrm7INQ/df7Cyw7zzzwTNm6Fvk\""
+                  },
+                  {
+                    "key": "Date",
+                    "value": "Wed, 25 Feb 2026 21:18:14 GMT"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Keep-Alive",
+                    "value": "timeout=5"
+                  }
+                ],
+                "cookie": [],
+                "body": "{\n    \"ok\": false,\n    \"data\": {},\n    \"errors\": [],\n    \"message\": \"Unauthorized\"\n}"
+              }
+            ]
+          },
+          {
+            "name": "update student",
+            "request": {
+              "auth": {
+                "type": "bearer",
+                "bearer": [
+                  {
+                    "key": "token",
+                    "value": "{{AUTH_TOKEN}}",
+                    "type": "string"
+                  }
+                ]
+              },
+              "method": "PATCH",
+              "header": [],
+              "body": {
+                "mode": "raw",
+                "raw": "{\n    \"id\": \"699f66bd8ce2bce2c92594af\",\n    \"firstName\": \" first \",\n    \"lastName\": \" last \",\n    \"email\": \"abc-004@test.com\",\n    \"phone\": \"+2348122270000\",\n    \"gender\": \"M\",\n    \"dateOfBirth\": \"2027-01-01\",\n    \"enrollmentDate\": \"2025-02-12\"\n}",
+                "options": {
+                  "raw": {
+                    "language": "json"
+                  }
+                }
+              },
+              "url": {
+                "raw": "{{BASE_URL}}/api/student/updateStudent",
+                "host": [
+                  "{{BASE_URL}}"
+                ],
+                "path": [
+                  "api",
+                  "student",
+                  "updateStudent"
+                ]
+              }
+            },
+            "response": [
+              {
+                "name": "[200]",
+                "originalRequest": {
+                  "method": "PATCH",
+                  "header": [],
+                  "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"id\": \"699f66bd8ce2bce2c92594af\",\n    \"firstName\": \" first \",\n    \"lastName\": \" last \",\n    \"email\": \"abc-004@test.com\",\n    \"phone\": \"+2348122270000\",\n    \"gender\": \"M\",\n    \"dateOfBirth\": \"2025-01-01\",\n    \"enrollmentDate\": \"2025-02-12\"\n}",
+                    "options": {
+                      "raw": {
+                        "language": "json"
+                      }
+                    }
+                  },
+                  "url": {
+                    "raw": "{{BASE_URL}}/api/student/updateStudent",
+                    "host": [
+                      "{{BASE_URL}}"
+                    ],
+                    "path": [
+                      "api",
+                      "student",
+                      "updateStudent"
+                    ]
+                  }
+                },
+                "status": "OK",
+                "code": 200,
+                "_postman_previewlanguage": null,
+                "header": [
+                  {
+                    "key": "X-Powered-By",
+                    "value": "Express"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json; charset=utf-8"
+                  },
+                  {
+                    "key": "Content-Length",
+                    "value": "479"
+                  },
+                  {
+                    "key": "ETag",
+                    "value": "W/\"1df-JOX5FR1uo7BoZdIiOi6+jAzYZig\""
+                  },
+                  {
+                    "key": "Date",
+                    "value": "Wed, 25 Feb 2026 21:20:38 GMT"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Keep-Alive",
+                    "value": "timeout=5"
+                  }
+                ],
+                "cookie": [],
+                "body": "{\n    \"ok\": true,\n    \"data\": {\n        \"firstName\": \"first\",\n        \"lastName\": \"last\",\n        \"email\": \"abc-004@test.com\",\n        \"phone\": \"+2348122270000\",\n        \"gender\": \"M\",\n        \"dateOfBirth\": \"2025-01-01T00:00:00.000Z\",\n        \"enrollmentDate\": \"2026-02-12T00:00:00.000Z\",\n        \"status\": \"ACTIVE\",\n        \"classroomId\": \"699da0f104fbab9906717e8a\",\n        \"schoolId\": \"699d6961c2be0ad8bdce930e\",\n        \"createdBy\": \"699c58c1e9172adfb4b3762b\",\n        \"createdAt\": \"2026-02-25T21:16:45.686Z\",\n        \"updatedAt\": \"2026-02-25T21:20:38.180Z\",\n        \"id\": \"699f66bd8ce2bce2c92594af\"\n    },\n    \"errors\": [],\n    \"message\": \"\"\n}"
+              },
+              {
+                "name": "[404]",
+                "originalRequest": {
+                  "method": "PATCH",
+                  "header": [],
+                  "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"id\": \"699de9919157ca8dd238676b\",\n    \"firstName\": \" first \",\n    \"lastName\": \" last \",\n    \"email\": \"abc-004@test.com\",\n    \"phone\": \"+2348122270000\",\n    \"gender\": \"M\",\n    \"dateOfBirth\": \"2025-01-01\",\n    \"enrollmentDate\": \"2025-02-12\"\n}",
+                    "options": {
+                      "raw": {
+                        "language": "json"
+                      }
+                    }
+                  },
+                  "url": {
+                    "raw": "{{BASE_URL}}/api/student/updateStudent",
+                    "host": [
+                      "{{BASE_URL}}"
+                    ],
+                    "path": [
+                      "api",
+                      "student",
+                      "updateStudent"
+                    ]
+                  }
+                },
+                "status": "Not Found",
+                "code": 404,
+                "_postman_previewlanguage": null,
+                "header": [
+                  {
+                    "key": "X-Powered-By",
+                    "value": "Express"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json; charset=utf-8"
+                  },
+                  {
+                    "key": "Content-Length",
+                    "value": "64"
+                  },
+                  {
+                    "key": "ETag",
+                    "value": "W/\"40-9fQcfMEY0a7R6qNQGsYP1tiJILE\""
+                  },
+                  {
+                    "key": "Date",
+                    "value": "Wed, 25 Feb 2026 21:15:49 GMT"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Keep-Alive",
+                    "value": "timeout=5"
+                  }
+                ],
+                "cookie": [],
+                "body": "{\n    \"ok\": false,\n    \"data\": {},\n    \"errors\": [],\n    \"message\": \"Student not found\"\n}"
+              },
+              {
+                "name": "[400]",
+                "originalRequest": {
+                  "method": "PATCH",
+                  "header": [],
+                  "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"id\": \"699f66bd8ce2bce2c92594af\",\n    \"firstName\": \" first \",\n    \"lastName\": \" last \",\n    \"email\": \"abc-004@test.com\",\n    \"phone\": \"+2348122270000\",\n    \"gender\": \"M\",\n    \"dateOfBirth\": \"2027-01-01\",\n    \"enrollmentDate\": \"2025-02-12\"\n}",
+                    "options": {
+                      "raw": {
+                        "language": "json"
+                      }
+                    }
+                  },
+                  "url": {
+                    "raw": "{{BASE_URL}}/api/student/updateStudent",
+                    "host": [
+                      "{{BASE_URL}}"
+                    ],
+                    "path": [
+                      "api",
+                      "student",
+                      "updateStudent"
+                    ]
+                  }
+                },
+                "status": "Bad Request",
+                "code": 400,
+                "_postman_previewlanguage": null,
+                "header": [
+                  {
+                    "key": "X-Powered-By",
+                    "value": "Express"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json; charset=utf-8"
+                  },
+                  {
+                    "key": "Content-Length",
+                    "value": "84"
+                  },
+                  {
+                    "key": "ETag",
+                    "value": "W/\"54-DuUD0IpwrRzH2uiSF/qsdxwM9SQ\""
+                  },
+                  {
+                    "key": "Date",
+                    "value": "Wed, 25 Feb 2026 21:21:38 GMT"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Keep-Alive",
+                    "value": "timeout=5"
+                  }
+                ],
+                "cookie": [],
+                "body": "{\n    \"ok\": false,\n    \"data\": {},\n    \"errors\": [],\n    \"message\": \"Date of birth cannot be in the future\"\n}"
+              }
+            ]
+          },
+          {
+            "name": "delete student",
+            "request": {
+              "auth": {
+                "type": "bearer",
+                "bearer": [
+                  {
+                    "key": "token",
+                    "value": "{{AUTH_TOKEN}}",
+                    "type": "string"
+                  }
+                ]
+              },
+              "method": "DELETE",
+              "header": [],
+              "url": {
+                "raw": "{{BASE_URL}}/api/student/deleteStudent?id=699f66bd8ce2bce2c92594af",
+                "host": [
+                  "{{BASE_URL}}"
+                ],
+                "path": [
+                  "api",
+                  "student",
+                  "deleteStudent"
+                ],
+                "query": [
+                  {
+                    "key": "id",
+                    "value": "699f66bd8ce2bce2c92594af"
+                  }
+                ]
+              }
+            },
+            "response": [
+              {
+                "name": "[404]",
+                "originalRequest": {
+                  "method": "DELETE",
+                  "header": [],
+                  "url": {
+                    "raw": "{{BASE_URL}}/api/student/deleteStudent?id=699de9919157ca8dd238676b",
+                    "host": [
+                      "{{BASE_URL}}"
+                    ],
+                    "path": [
+                      "api",
+                      "student",
+                      "deleteStudent"
+                    ],
+                    "query": [
+                      {
+                        "key": "id",
+                        "value": "699de9919157ca8dd238676b"
+                      }
+                    ]
+                  }
+                },
+                "status": "Not Found",
+                "code": 404,
+                "_postman_previewlanguage": null,
+                "header": [
+                  {
+                    "key": "X-Powered-By",
+                    "value": "Express"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json; charset=utf-8"
+                  },
+                  {
+                    "key": "Content-Length",
+                    "value": "64"
+                  },
+                  {
+                    "key": "ETag",
+                    "value": "W/\"40-9fQcfMEY0a7R6qNQGsYP1tiJILE\""
+                  },
+                  {
+                    "key": "Date",
+                    "value": "Wed, 25 Feb 2026 21:16:29 GMT"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Keep-Alive",
+                    "value": "timeout=5"
+                  }
+                ],
+                "cookie": [],
+                "body": "{\n    \"ok\": false,\n    \"data\": {},\n    \"errors\": [],\n    \"message\": \"Student not found\"\n}"
+              },
+              {
+                "name": "[200]",
+                "originalRequest": {
+                  "method": "DELETE",
+                  "header": [],
+                  "url": {
+                    "raw": "{{BASE_URL}}/api/student/deleteStudent?id=699f66bd8ce2bce2c92594af",
+                    "host": [
+                      "{{BASE_URL}}"
+                    ],
+                    "path": [
+                      "api",
+                      "student",
+                      "deleteStudent"
+                    ],
+                    "query": [
+                      {
+                        "key": "id",
+                        "value": "699f66bd8ce2bce2c92594af"
+                      }
+                    ]
+                  }
+                },
+                "status": "OK",
+                "code": 200,
+                "_postman_previewlanguage": null,
+                "header": [
+                  {
+                    "key": "X-Powered-By",
+                    "value": "Express"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json; charset=utf-8"
+                  },
+                  {
+                    "key": "Content-Length",
+                    "value": "46"
+                  },
+                  {
+                    "key": "ETag",
+                    "value": "W/\"2e-aTovcSdKccVyck+FV6HREsBPP6M\""
+                  },
+                  {
+                    "key": "Date",
+                    "value": "Wed, 25 Feb 2026 21:22:01 GMT"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Keep-Alive",
+                    "value": "timeout=5"
+                  }
+                ],
+                "cookie": [],
+                "body": "{\n    \"ok\": true,\n    \"data\": {},\n    \"errors\": [],\n    \"message\": \"\"\n}"
+              },
+              {
+                "name": "[401]",
+                "originalRequest": {
+                  "method": "DELETE",
+                  "header": [],
+                  "url": {
+                    "raw": "{{BASE_URL}}/api/student/deleteStudent?id=699f66bd8ce2bce2c92594af",
+                    "host": [
+                      "{{BASE_URL}}"
+                    ],
+                    "path": [
+                      "api",
+                      "student",
+                      "deleteStudent"
+                    ],
+                    "query": [
+                      {
+                        "key": "id",
+                        "value": "699f66bd8ce2bce2c92594af"
+                      }
+                    ]
+                  }
+                },
+                "status": "Unauthorized",
+                "code": 401,
+                "_postman_previewlanguage": null,
+                "header": [
+                  {
+                    "key": "X-Powered-By",
+                    "value": "Express"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json; charset=utf-8"
+                  },
+                  {
+                    "key": "Content-Length",
+                    "value": "59"
+                  },
+                  {
+                    "key": "ETag",
+                    "value": "W/\"3b-QGrm7INQ/df7Cyw7zzzwTNm6Fvk\""
+                  },
+                  {
+                    "key": "Date",
+                    "value": "Wed, 25 Feb 2026 21:27:21 GMT"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Keep-Alive",
+                    "value": "timeout=5"
+                  }
+                ],
+                "cookie": [],
+                "body": "{\n    \"ok\": false,\n    \"data\": {},\n    \"errors\": [],\n    \"message\": \"Unauthorized\"\n}"
+              }
+            ]
+          },
+          {
+            "name": "enroll student",
+            "request": {
+              "auth": {
+                "type": "bearer",
+                "bearer": [
+                  {
+                    "key": "token",
+                    "value": "{{AUTH_TOKEN}}",
+                    "type": "string"
+                  }
+                ]
+              },
+              "method": "POST",
+              "header": [],
+              "body": {
+                "mode": "raw",
+                "raw": "{\n    \"studentId\": \"699e2cf792f6f052643e19e1\",\n    \"classroomId\": \"699da0f104fbab9906717e8a\"\n}",
+                "options": {
+                  "raw": {
+                    "language": "json"
+                  }
+                }
+              },
+              "url": {
+                "raw": "{{BASE_URL}}/api/student/enrollStudent",
+                "host": [
+                  "{{BASE_URL}}"
+                ],
+                "path": [
+                  "api",
+                  "student",
+                  "enrollStudent"
+                ]
+              }
+            },
+            "response": [
+              {
+                "name": "[409]",
+                "originalRequest": {
+                  "method": "POST",
+                  "header": [],
+                  "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"studentId\": \"699e2cf792f6f052643e19e1\",\n    \"classroomId\": \"699da0f104fbab9906717e8a\"\n}",
+                    "options": {
+                      "raw": {
+                        "language": "json"
+                      }
+                    }
+                  },
+                  "url": {
+                    "raw": "{{BASE_URL}}/api/student/enrollStudent",
+                    "host": [
+                      "{{BASE_URL}}"
+                    ],
+                    "path": [
+                      "api",
+                      "student",
+                      "enrollStudent"
+                    ]
+                  }
+                },
+                "status": "Conflict",
+                "code": 409,
+                "_postman_previewlanguage": null,
+                "header": [
+                  {
+                    "key": "X-Powered-By",
+                    "value": "Express"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json; charset=utf-8"
+                  },
+                  {
+                    "key": "Content-Length",
+                    "value": "84"
+                  },
+                  {
+                    "key": "ETag",
+                    "value": "W/\"54-nQxhXkMHBiW3MNiqZ8gEcoHSF0U\""
+                  },
+                  {
+                    "key": "Date",
+                    "value": "Wed, 25 Feb 2026 21:22:18 GMT"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Keep-Alive",
+                    "value": "timeout=5"
+                  }
+                ],
+                "cookie": [],
+                "body": "{\n    \"ok\": false,\n    \"data\": {},\n    \"errors\": [],\n    \"message\": \"Student already enrolled in classroom\"\n}"
+              },
+              {
+                "name": "[401]",
+                "originalRequest": {
+                  "method": "POST",
+                  "header": [],
+                  "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"studentId\": \"699e2cf792f6f052643e19e1\",\n    \"classroomId\": \"699da0f104fbab9906717e8a\"\n}",
+                    "options": {
+                      "raw": {
+                        "language": "json"
+                      }
+                    }
+                  },
+                  "url": {
+                    "raw": "{{BASE_URL}}/api/student/enrollStudent",
+                    "host": [
+                      "{{BASE_URL}}"
+                    ],
+                    "path": [
+                      "api",
+                      "student",
+                      "enrollStudent"
+                    ]
+                  }
+                },
+                "status": "Unauthorized",
+                "code": 401,
+                "_postman_previewlanguage": null,
+                "header": [
+                  {
+                    "key": "X-Powered-By",
+                    "value": "Express"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json; charset=utf-8"
+                  },
+                  {
+                    "key": "Content-Length",
+                    "value": "59"
+                  },
+                  {
+                    "key": "ETag",
+                    "value": "W/\"3b-QGrm7INQ/df7Cyw7zzzwTNm6Fvk\""
+                  },
+                  {
+                    "key": "Date",
+                    "value": "Wed, 25 Feb 2026 21:27:37 GMT"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Keep-Alive",
+                    "value": "timeout=5"
+                  }
+                ],
+                "cookie": [],
+                "body": "{\n    \"ok\": false,\n    \"data\": {},\n    \"errors\": [],\n    \"message\": \"Unauthorized\"\n}"
+              }
+            ]
+          },
+          {
+            "name": "transfer student",
+            "request": {
+              "auth": {
+                "type": "bearer",
+                "bearer": [
+                  {
+                    "key": "token",
+                    "value": "{{AUTH_TOKEN}}",
+                    "type": "string"
+                  }
+                ]
+              },
+              "method": "POST",
+              "header": [],
+              "body": {
+                "mode": "raw",
+                "raw": "{\n    \"studentId\": \"699e2cf792f6f052643e19e1\",\n    \"targetSchoolId\": \"699d6435001486d4e122d677\"\n}",
+                "options": {
+                  "raw": {
+                    "language": "json"
+                  }
+                }
+              },
+              "url": {
+                "raw": "{{BASE_URL}}/api/student/transferStudent",
+                "host": [
+                  "{{BASE_URL}}"
+                ],
+                "path": [
+                  "api",
+                  "student",
+                  "transferStudent"
+                ]
+              }
+            },
+            "response": [
+              {
+                "name": "[401]",
+                "originalRequest": {
+                  "method": "POST",
+                  "header": [],
+                  "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"studentId\": \"699e2cf792f6f052643e19e1\",\n    \"targetSchoolId\": \"699d6435001486d4e122d677\"\n}",
+                    "options": {
+                      "raw": {
+                        "language": "json"
+                      }
+                    }
+                  },
+                  "url": {
+                    "raw": "http://localhost:5111/api/student/transferStudent",
+                    "protocol": "http",
+                    "host": [
+                      "localhost"
+                    ],
+                    "port": "5111",
+                    "path": [
+                      "api",
+                      "student",
+                      "transferStudent"
+                    ]
+                  }
+                },
+                "status": "Unauthorized",
+                "code": 401,
+                "_postman_previewlanguage": null,
+                "header": [
+                  {
+                    "key": "X-Powered-By",
+                    "value": "Express"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json; charset=utf-8"
+                  },
+                  {
+                    "key": "Content-Length",
+                    "value": "59"
+                  },
+                  {
+                    "key": "ETag",
+                    "value": "W/\"3b-QGrm7INQ/df7Cyw7zzzwTNm6Fvk\""
+                  },
+                  {
+                    "key": "Date",
+                    "value": "Wed, 25 Feb 2026 21:30:33 GMT"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Keep-Alive",
+                    "value": "timeout=5"
+                  }
+                ],
+                "cookie": [],
+                "body": "{\n    \"ok\": false,\n    \"data\": {},\n    \"errors\": [],\n    \"message\": \"Unauthorized\"\n}"
+              },
+              {
+                "name": "[404]",
+                "originalRequest": {
+                  "method": "POST",
+                  "header": [],
+                  "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"studentId\": \"699e2cf792f6f052643e19e2\",\n    \"targetSchoolId\": \"699d6435001486d4e122d677\"\n}",
+                    "options": {
+                      "raw": {
+                        "language": "json"
+                      }
+                    }
+                  },
+                  "url": {
+                    "raw": "{{BASE_URL}}/api/student/transferStudent",
+                    "host": [
+                      "{{BASE_URL}}"
+                    ],
+                    "path": [
+                      "api",
+                      "student",
+                      "transferStudent"
+                    ]
+                  }
+                },
+                "status": "Not Found",
+                "code": 404,
+                "_postman_previewlanguage": null,
+                "header": [
+                  {
+                    "key": "X-Powered-By",
+                    "value": "Express"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json; charset=utf-8"
+                  },
+                  {
+                    "key": "Content-Length",
+                    "value": "64"
+                  },
+                  {
+                    "key": "ETag",
+                    "value": "W/\"40-9fQcfMEY0a7R6qNQGsYP1tiJILE\""
+                  },
+                  {
+                    "key": "Date",
+                    "value": "Wed, 25 Feb 2026 21:33:57 GMT"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Keep-Alive",
+                    "value": "timeout=5"
+                  }
+                ],
+                "cookie": [],
+                "body": "{\n    \"ok\": false,\n    \"data\": {},\n    \"errors\": [],\n    \"message\": \"Student not found\"\n}"
+              },
+              {
+                "name": "[404] school not found",
+                "originalRequest": {
+                  "method": "POST",
+                  "header": [],
+                  "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"studentId\": \"699e2cf792f6f052643e19e1\",\n    \"targetSchoolId\": \"699d6435001486d4e122d678\"\n}",
+                    "options": {
+                      "raw": {
+                        "language": "json"
+                      }
+                    }
+                  },
+                  "url": {
+                    "raw": "{{BASE_URL}}/api/student/transferStudent",
+                    "host": [
+                      "{{BASE_URL}}"
+                    ],
+                    "path": [
+                      "api",
+                      "student",
+                      "transferStudent"
+                    ]
+                  }
+                },
+                "status": "Not Found",
+                "code": 404,
+                "_postman_previewlanguage": null,
+                "header": [
+                  {
+                    "key": "X-Powered-By",
+                    "value": "Express"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json; charset=utf-8"
+                  },
+                  {
+                    "key": "Content-Length",
+                    "value": "70"
+                  },
+                  {
+                    "key": "ETag",
+                    "value": "W/\"46-cmKGstSYuThWKFwY9bb64siWk7Q\""
+                  },
+                  {
+                    "key": "Date",
+                    "value": "Wed, 25 Feb 2026 21:34:36 GMT"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Keep-Alive",
+                    "value": "timeout=5"
+                  }
+                ],
+                "cookie": [],
+                "body": "{\n    \"ok\": false,\n    \"data\": {},\n    \"errors\": [],\n    \"message\": \"Target School not found\"\n}"
+              },
+              {
+                "name": "[200]",
+                "originalRequest": {
+                  "method": "POST",
+                  "header": [],
+                  "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"studentId\": \"699e2cf792f6f052643e19e1\",\n    \"targetSchoolId\": \"699d6435001486d4e122d677\"\n}",
+                    "options": {
+                      "raw": {
+                        "language": "json"
+                      }
+                    }
+                  },
+                  "url": {
+                    "raw": "{{BASE_URL}}/api/student/transferStudent",
+                    "host": [
+                      "{{BASE_URL}}"
+                    ],
+                    "path": [
+                      "api",
+                      "student",
+                      "transferStudent"
+                    ]
+                  }
+                },
+                "status": "OK",
+                "code": 200,
+                "_postman_previewlanguage": null,
+                "header": [
+                  {
+                    "key": "X-Powered-By",
+                    "value": "Express"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json; charset=utf-8"
+                  },
+                  {
+                    "key": "Content-Length",
+                    "value": "424"
+                  },
+                  {
+                    "key": "ETag",
+                    "value": "W/\"1a8-vKtKPnF6ulCaHY+MOUV773JHZyU\""
+                  },
+                  {
+                    "key": "Date",
+                    "value": "Wed, 25 Feb 2026 21:43:04 GMT"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Keep-Alive",
+                    "value": "timeout=5"
+                  }
+                ],
+                "cookie": [],
+                "body": "{\n    \"ok\": true,\n    \"data\": {\n        \"firstName\": \"first\",\n        \"lastName\": \"last\",\n        \"email\": null,\n        \"phone\": \"+2348122270000\",\n        \"gender\": \"M\",\n        \"dateOfBirth\": \"2025-01-01T00:00:00.000Z\",\n        \"status\": \"ACTIVE\",\n        \"schoolId\": \"699d6435001486d4e122d677\",\n        \"createdBy\": \"699c58c1e9172adfb4b3762b\",\n        \"enrollmentDate\": \"2026-02-25T21:43:04.304Z\",\n        \"createdAt\": \"2026-02-25T21:43:04.306Z\",\n        \"updatedAt\": \"2026-02-25T21:43:04.306Z\",\n        \"id\": \"699f6ce80a862f53ced60aae\"\n    },\n    \"errors\": [],\n    \"message\": \"\"\n}"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "token",
+        "item": []
+      }
+    ],
+    "event": [
+      {
+        "listen": "prerequest",
+        "script": {
+          "type": "text/javascript",
+          "packages": {},
+          "requests": {},
+          "exec": [
+            ""
+          ]
+        }
+      },
+      {
+        "listen": "test",
+        "script": {
+          "type": "text/javascript",
+          "packages": {},
+          "requests": {},
+          "exec": [
+            ""
+          ]
+        }
+      }
+    ],
+    "variable": [
+      {
+        "key": "AUTH_TOKEN",
+        "value": ""
+      },
+      {
+        "key": "BASE_URL",
+        "value": ""
+      }
+    ]
+  }

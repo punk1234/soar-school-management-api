@@ -13,7 +13,11 @@ module.exports = {
         return weekOfMonth;
     },
     getTimeInMinutes: ()=>{
-        let milli = new Date().getTime();
+        let milli = Date.now();
         return Math.floor(milli / 60000);
+    },
+    isLessThanNow: (d)=>{
+        const date = new Date(d);
+        return (date.getTime() < Date.now());
     }
 }

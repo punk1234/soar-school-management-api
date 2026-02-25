@@ -71,7 +71,7 @@ module.exports = class ApiHandler {
                                 this.mwsStack[`${mk}.${fnName}`].push(param);
                             }
                         }
-                    })
+                    });
                     
                     // console.log(`* ${i} :`, 'args=', params);
 
@@ -110,14 +110,14 @@ module.exports = class ApiHandler {
     async _exec({targetModule, fnName, cb, data}){
         let result = {};
         
-            try {
-                result = await targetModule[`${fnName}`](data);
-            } catch (err){
-                console.log(`error`, err);
-                result.error = `${fnName} failed to execute`;
-            }
+        try {
+            result = await targetModule[`${fnName}`](data);
+        } catch (err){
+            console.log(`error`, err);
+            result.error = `${fnName} failed to execute`;
+        }
     
-        if(cb)cb(result);
+        if(cb) cb(result);
         return result;
     }
 
@@ -132,7 +132,7 @@ module.exports = class ApiHandler {
 
         /** validate module */
         if(!moduleMatrix) return this.managers.responseDispatcher.dispatch(res, {ok: false, message: `module ${moduleName} not found`});
-        
+
         /** validate method */
         if(!moduleMatrix[method]){
             return this.managers.responseDispatcher.dispatch(res, {ok: false, message: `unsupported method ${method} for ${moduleName}`});
@@ -152,26 +152,27 @@ module.exports = class ApiHandler {
 
             let body = req.body || {};
             let result = await this._exec({targetModule: this.managers[moduleName], fnName, data: {
-                ...body, 
+                ...body,
+                ...req.query,
                 ...results,
                 res,
             }});
-            if(!result)result={}
+            if(!result)result={};
 
             if(result.selfHandleResponse){
                 // do nothing if response handeled
             } else {
-                
+
                 if(result.errors){
                     return this.managers.responseDispatcher.dispatch(res, {ok: false, errors: result.errors});
                 } else if(result.error){
-                    return this.managers.responseDispatcher.dispatch(res, {ok: false, message: result.error});
+                    return this.managers.responseDispatcher.dispatch(res, {ok: false, message: result.error, code: result.code});
                 } else {
                     return this.managers.responseDispatcher.dispatch(res, {ok:true, data: result});
                 }
             }
         }});
-        hotBolt.run();    
+        hotBolt.run();
         
     }
 }

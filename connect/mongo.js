@@ -3,11 +3,8 @@ mongoose.Promise    = global.Promise;
 
 module.exports = ({uri})=>{
   //database connection
-  mongoose.connect(uri, {
-    useNewUrlParser: true,
-    useUnifiedTopology: true,
-  });
-
+  mongoose.connect(uri);
+  mongoose.set('strictQuery', true);
 
   // When successfully connected
   mongoose.connection.on('connected', function () {
