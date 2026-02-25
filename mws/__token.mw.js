@@ -4,7 +4,7 @@ module.exports = ({ meta, config, managers }) =>{
             console.log('token required but not found')
             return managers.responseDispatcher.dispatch(res, {ok: false, code:401, errors: 'unauthorized'});
         }
-        let decoded = null
+        let decoded = null;
         try {
             decoded = managers.token.verifyShortToken({token: req.headers.token});
             if(!decoded){
@@ -15,7 +15,7 @@ module.exports = ({ meta, config, managers }) =>{
             console.log('failed to decode-2')
             return managers.responseDispatcher.dispatch(res, {ok: false, code:401, errors: 'unauthorized'});
         }
-    
+
         next(decoded);
     }
 }

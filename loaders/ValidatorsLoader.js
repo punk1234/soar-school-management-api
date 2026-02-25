@@ -10,6 +10,7 @@ module.exports = class ValidatorsLoader {
         this.models = models;
         this.customValidators = customValidators;
     }
+
     load(){
 
         const validators = {};

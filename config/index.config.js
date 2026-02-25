@@ -1,6 +1,6 @@
+require('dotenv').config();
 
-require('dotenv').config()
-const os                               = require('os');
+const os                               = require('node:os');
 const pjson                            = require('../package.json');
 const utils                            = require('../libs/utils');
 const SERVICE_NAME                     = (process.env.SERVICE_NAME)? utils.slugify(process.env.SERVICE_NAME):pjson.name;
@@ -46,7 +46,5 @@ config.dotEnv = {
     LONG_TOKEN_SECRET,
     SHORT_TOKEN_SECRET,
 };
-
-
 
 module.exports = config;

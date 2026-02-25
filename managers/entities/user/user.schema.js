@@ -1,12 +1,24 @@
-
-
 module.exports = {
     createUser: [
         {
-            model: 'username',
+            model: 'name',
             required: true,
         },
+        {
+            model: 'email',
+            required: true,
+        },
+        {
+            model: 'password',
+            required: true,
+        },
+        {
+            model: 'role',
+            required: false, // Optional, defaults to schoolAdmin
+        },
+        {
+            model: 'schoolId',
+            required: false
+        }
     ],
 }
-
-

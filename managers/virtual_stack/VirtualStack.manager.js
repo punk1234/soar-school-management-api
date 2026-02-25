@@ -5,7 +5,7 @@ module.exports = class VirtualStack {
 
     /**
      * 
-     * @param {object} mwsRepo key=middlewar key value=functon
+     * @param {object} mwsRepo key=middleware key value=functon
      * @param {array of strings} prestack array of default 
      * middlewares that will be executed before any stack
      */
